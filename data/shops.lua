@@ -3307,21 +3307,5 @@ return {
 		},
 	},
 
-	FutureShop = {
-		name = 'Future Shop',
-		inventory = {
-			{ name = 'hoverboard', price = 40000, count = 25, currency = 'money' },
-			{ name = 'hoverboard_02', price = 45000, count = 25, currency = 'money' },
-			{ name = 'hoverboard_03', price = 50000, count = 25, currency = 'money' },
-			{ name = 'hoverbomb', price = 55000, count = 25, currency = 'money' },
-		},
-		targets = {
-			{
-				ped = `u_m_y_rsranger_01`,
-				scenario = 'WORLD_HUMAN_STAND_MOBILE',
-				loc = vec3(-1403.8107, -1417.5709, 5.6231),
-				heading = 31.1346,
-			}
-		}
-	},
+	-- Future Shop hoverboards moved to moonlit-boarding Jam Shop (3D preview).
 }
