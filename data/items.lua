@@ -26822,19 +26822,10 @@ return {
 		description = "Contains various firearms",
 		weight = 500,
 		stack = true,
-		close = false,
+		close = true,
 		consume = 0,
 		server = {
-			export = "sleepless_lootbox.gun_case",
-		},
-		buttons = {
-			{
-				label = 'Preview Case',
-				action = function(slot)
-					exports.ox_inventory:closeInventory()
-					exports.sleepless_lootbox:preview('gun_case')
-				end
-			},
+			export = "moonlit-lootbox.gun_case",
 		},
 	},
 
@@ -26843,17 +26834,8 @@ return {
 		description = "Contains useful supplies and materials",
 		weight = 1000,
 		stack = true,
-		close = false,
+		close = true,
 		consume = 0,
-		buttons = {
-			{
-				label = 'Preview Case',
-				action = function(slot)
-					exports.ox_inventory:closeInventory()
-					exports.sleepless_lootbox:preview('supply_crate')
-				end
-			},
-		},
 	},
 
 	["vip_case"] = {
@@ -26861,17 +26843,8 @@ return {
 		description = "Premium rewards for VIP members",
 		weight = 500,
 		stack = true,
-		close = false,
+		close = true,
 		consume = 0,
-		buttons = {
-			{
-				label = 'Preview Case',
-				action = function(slot)
-					exports.ox_inventory:closeInventory()
-					exports.sleepless_lootbox:preview('vip_case')
-				end
-			},
-		},
 	},
 
 	["fishing_chest_money"] = {
@@ -26879,19 +26852,10 @@ return {
 		description = "Open for a cash reward.",
 		weight = 2,
 		stack = true,
-		close = false,
+		close = true,
 		consume = 0,
 		server = {
-			export = "sleepless_lootbox.fishing_chest_money",
-		},
-		buttons = {
-			{
-				label = "Preview Case",
-				action = function(slot)
-					exports.ox_inventory:closeInventory()
-					exports.sleepless_lootbox:preview("fishing_chest_money")
-				end,
-			},
+			export = "moonlit-lootbox.fishing_chest_money",
 		},
 	},
 
