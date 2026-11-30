@@ -26859,6 +26859,21 @@ return {
 		},
 	},
 
+	["treasure_chest_gold"] = {
+		label = "Gold Treasure Chest",
+		description = "Heavy with pirate gold.",
+		weight = 5,
+		stack = true,
+		close = true,
+		consume = 0,
+		client = {
+			image = "treasure_box.png",
+		},
+		server = {
+			export = "moonlit-lootbox.treasure_chest_gold",
+		},
+	},
+
 	["kq_meth_low"] = {
 		label = "Meth (Low grade)",
 		weight = 100,
