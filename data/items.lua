@@ -27068,15 +27068,15 @@ return {
 		stack = true,
 		close = true,
 		client = {
-			image = "mozzarellasticks.png",
-			status = { hunger = 25 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			image = "vanillacarbonmilkshake.png",
+			status = { thirst = 30 },
+			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
 			prop = {
-				model = 'prop_cs_burger_01',
-				pos = vec3(0.05, -0.02, -0.03),
-				rot = vec3(0.0, 0.0, 0.0)
+				model = 'prop_ecola_can',
+				pos = vec3(0.01, 0.01, 0.06),
+				rot = vec3(5.0, 5.0, -180.5)
 			},
-			usetime = 5000,
+			usetime = 3000,
 		},
 	},
 	["thedoubletap"] = {
@@ -27087,7 +27087,7 @@ return {
 		stack = true,
 		close = true,
 		client = {
-			image = "vanillacarbonmilkshake.png",
+			image = "thedoubletap.png",
 			status = { thirst = 30 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
 			prop = {
