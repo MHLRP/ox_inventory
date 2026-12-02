@@ -4,10 +4,16 @@ assert(lib.checkDependency('qbx_vehicles', '1.2.0'), 'qbx_vehicles v1.2.0 or hig
 local Inventory = require 'modules.inventory.server'
 local db = require 'modules.mysql.server'
 
-db.setup({
-	user = { table = 'players', col = 'citizenid' },
-	vehicle = { table = 'player_vehicles', col = 'id' },
-})
+-- Don't let schema setup kill the whole resource (and wipe RegisterShop) on a MySQL hiccup.
+do
+	local ok, err = pcall(db.setup, {
+		user = { table = 'players', col = 'citizenid' },
+		vehicle = { table = 'player_vehicles', col = 'id' },
+	})
+	if not ok then
+		warn(('[ox_inventory] db.setup failed: %s'):format(tostring(err)))
+	end
+end
 
 local QBX = exports.qbx_core
 

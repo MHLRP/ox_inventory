@@ -22420,6 +22420,20 @@ return {
 		close = true,
 		description = "A portable beehive. Use to place a hive in the world.",
 	},
+	["beehive_rustic"] = {
+		label = "Rustic Beehive",
+		weight = 2000,
+		stack = false,
+		close = true,
+		description = "An alternate hive shell. Same colony gameplay, different look.",
+	},
+	["honeycomb"] = {
+		label = "Honeycomb",
+		weight = 50,
+		stack = false,
+		close = true,
+		description = "A filled honeycomb frame from a hive. Spin it in a honey separator for jars.",
+	},
 	["queen_bee"] = {
 		label = "Queen Bee",
 		weight = 100,
@@ -22502,7 +22516,7 @@ return {
 		weight = 200,
 		stack = true,
 		close = true,
-		description = "Use near a wild bee swarm to catch worker bees. May rarely catch a queen.",
+		description = "Set it down inside a wild bee swarm and leave it. Come back later to collect the worker bees. May also hold a queen.",
 	},
 	["beekeeping_guide"] = {
 		label = "Beekeeper's Strain Guide",

@@ -1,9 +1,20 @@
 if not lib then return end
 
-require 'modules.bridge.server'
-require 'modules.crafting.server'
+-- Shops MUST load while lib is valid. Bridge failures used to set lib=nil and, with
+-- upstream order (bridge → shops), shops then no-op'd and RegisterShop never existed.
+local function safeRequire(modulePath)
+    local ok, err = pcall(require, modulePath)
+    if not ok then
+        warn(('[ox_inventory] failed to load %s: %s'):format(modulePath, err))
+        return false
+    end
+    return true
+end
+
 require 'modules.shops.server'
-require 'modules.pefcl.server'
+safeRequire 'modules.bridge.server'
+safeRequire 'modules.crafting.server'
+safeRequire 'modules.pefcl.server'
 
 if GetConvar('inventory:versioncheck', 'true') == 'true' then
     lib.versionCheck('overextended/ox_inventory')

@@ -1,4 +1,6 @@
-if not lib then return end
+if not lib then
+	error('ox_inventory shops module loaded without lib — RegisterShop cannot be exported', 0)
+end
 
 local Items = require 'modules.items.server'
 local Inventory = require 'modules.inventory.server'
@@ -112,15 +114,19 @@ local function createShop(shopType, id)
 	return shop[id]
 end
 
-for shopType, shopDetails in pairs(lib.load('data.shops') or {}) do
-	registerShopType(shopType, shopDetails)
-end
-
 ---@param shopType string
 ---@param shopDetails OxShop
+-- Register export BEFORE loading data.shops so a bad shop entry can't wipe RegisterShop.
 exports('RegisterShop', function(shopType, shopDetails)
 	registerShopType(shopType, shopDetails)
 end)
+
+for shopType, shopDetails in pairs(lib.load('data.shops') or {}) do
+	local ok, err = pcall(registerShopType, shopType, shopDetails)
+	if not ok then
+		print(('^1[ox_inventory]^0 failed to register shop %s: %s'):format(tostring(shopType), tostring(err)))
+	end
+end
 
 lib.callback.register('ox_inventory:openShop', function(source, data)
 	local playerInv, shop = Inventory(source)
