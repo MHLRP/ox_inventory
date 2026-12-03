@@ -27778,7 +27778,7 @@ return {
 		},
 	},
 	["dinonugs"] = {
-		label = "Dino Nugs",
+		label = "Eternal Dino Nuggies",
 		weight = 300,
 		degrade = 60 * 72,
 		decay = true,
