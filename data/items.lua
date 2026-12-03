@@ -27239,7 +27239,7 @@ return {
 		},
 	},
 	["chromeonionrings"] = {
-		label = "Chrome Onion Rings",
+		label = "Onionionionion Rings",
 		weight = 250,
 		degrade = 60 * 72,
 		decay = true,
@@ -28150,7 +28150,7 @@ return {
 		},
 	},
 	["thereaper"] = {
-		label = "The Reaper",
+		label = "Munin's Ember Cream",
 		weight = 350,
 		degrade = 60 * 72,
 		decay = true,
@@ -28204,6 +28204,26 @@ return {
 		client = {
 			image = "tortilla_soup.png",
 			status = { hunger = 35 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'prop_cs_burger_01',
+				pos = vec3(0.05, -0.02, -0.03),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+	["golden_comfort"] = {
+		label = "Golden Comfort",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Chicken, veggies, and pasta or rice.",
+		client = {
+			image = "golden_comfort.png",
+			status = { hunger = 40 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = {
 				model = 'prop_cs_burger_01',
