@@ -27453,15 +27453,15 @@ return {
 	},
 
 	["lunalux_crystaltumbler"] = {
-		label = "Crystal Tumbler",
+		label = "Crystal Tumbler Whiskey",
 		weight = 290,
 		stack = true,
 		close = true,
-		description = "A chilled pour served in a crystal tumbler.",
+		description = "Mount Whiskey served in a crystal tumbler.",
 	},
 
 	["lunalux_margarita"] = {
-		label = "Margarita",
+		label = "Mixed Margarita",
 		weight = 290,
 		stack = true,
 		close = true,
@@ -27469,7 +27469,7 @@ return {
 	},
 
 	["lunalux_twilightdrink"] = {
-		label = "Twilight Drink",
+		label = "Twilight Mixed Drink",
 		weight = 290,
 		stack = true,
 		close = true,
@@ -27535,7 +27535,7 @@ return {
 	},
 
 	["lunalux_mooncake"] = {
-		label = "Mooncake",
+		label = "Crescent Moon Cake",
 		weight = 150,
 		degrade = 60 * 72,
 		decay = true,
@@ -27556,7 +27556,7 @@ return {
 	},
 
 	["lunalux_duck"] = {
-		label = "Duck",
+		label = "Duck & Greens",
 		weight = 400,
 		degrade = 60 * 72,
 		decay = true,

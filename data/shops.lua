@@ -1784,21 +1784,21 @@ return {
 		}
 	},
 
-	Fishing = {
-		name = 'Outdoor Shop',
+	-- Fishing gear: moonlit-fishing Tackle Shop UI (Paleto Cove).
+	-- Hunting supplies next to moonlit-hunting sell ped (Paleto processing).
+	Hunting = {
+		name = 'Hunting Supplies',
 		blip = {
-			id = 68, colour = 0, scale = 0.6
+			id = 141, colour = 0, scale = 0.6
 		},
 		inventory = {
-			{ name = 'fishingrod',           price = 100,  count = 25,  currency = 'money' },
-			{ name = 'worm_bait',            price = 20,   count = 100, currency = 'money' },
 			{ name = 'hunting_guide',        price = 5,    count = 100, currency = 'money' },
 			{ name = 'huntingbait',          price = 25,   count = 75,  currency = 'money' },
-			{ name = 'weapon_musket',        price = 2500, count = 10,  metadata = { registered = true }, license = 'weapon' },
+			{ name = 'WEAPON_MUSKET',        price = 2500, count = 10,  metadata = { registered = true }, license = 'weapon' },
 			{ name = 'ammo-musket',          price = 50,   count = 75,  currency = 'money' },
-			{ name = 'weapon_marksmanrifle', price = 8000, count = 5,   metadata = { registered = true }, license = 'weapon' },
+			{ name = 'WEAPON_MARKSMANRIFLE', price = 8000, count = 5,   metadata = { registered = true }, license = 'weapon' },
 			{ name = 'ammo-sniper',          price = 80,   count = 50,  currency = 'money' },
-			{ name = 'weapon_knife',         price = 150,  count = 25,  currency = 'money' },
+			{ name = 'WEAPON_KNIFE',         price = 150,  count = 25,  currency = 'money' },
 			{ name = 'animal_tracker',       price = 1200, count = 15,  currency = 'money' },
 			{ name = 'firewood',             price = 400,  count = 40,  currency = 'money' },
 			{ name = 'chair',                price = 200,  count = 15,  currency = 'money' },
@@ -1806,10 +1806,11 @@ return {
 		},
 		targets = {
 			{
-				ped = `s_m_m_migrant_01`,
+				ped = `s_m_m_ammucountry`,
 				scenario = 'WORLD_HUMAN_STAND_MOBILE',
-				loc = vec3(-1592.6177, 5197.5156, 3.3590),
-				heading = 18.1384,
+				-- Slightly offset from Sell Hunting Goods ped at -66.83, 6263.82
+				loc = vec3(-69.15, 6261.40, 30.09),
+				heading = 44.5,
 			}
 		}
 	},
@@ -3299,6 +3300,7 @@ return {
 			{ name = 'watermelon_seed',  price = 22 },
 			{ name = 'pumpkin_seed',     price = 20 },
 			{ name = 'beehive',          price = 12500 },
+			{ name = 'beehive_rustic',   price = 12500 },
 			{ name = 'queen_bee',        price = 1000 },
 			{ name = 'worker_bees',      price = 80 },
 			{ name = 'bee_trap',         price = 120 },
