@@ -130,6 +130,14 @@ exports('getCurrentWeapon', function()
 	return currentWeapon
 end)
 
+-- Scripted melee (moonlit-combat katana) never registers as a native melee action.
+AddEventHandler('ox_inventory:scriptedMeleeSwing', function()
+	if currentWeapon and currentWeapon.melee and currentWeapon.metadata.durability then
+		currentWeapon.melee += 1
+		currentWeapon.timer = GetGameTimer() + 200
+	end
+end)
+
 exports('isVehicleWeaponStowed', function()
 	return vehicleWeaponStowed == true
 end)
