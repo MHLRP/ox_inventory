@@ -974,7 +974,7 @@ return {
 		},
 
 		['WEAPON_SILVER'] = {
-			label = 'CyberHeX 1193 Pheonix',
+			label = 'CyberHeX 1193 Phoenix',
 			weight = 700,
 			durability = 0.2,
 			ammoname = 'ammo-9',
