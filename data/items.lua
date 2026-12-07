@@ -6644,6 +6644,39 @@ return {
 		description = "",
 	},
 
+	["square_yams"] = {
+		label = "Ube",
+		weight = 200,
+		stack = true,
+		close = true,
+		description = "Purple ube / square yams for UwU Cafe.",
+		client = {
+			image = "square_yams.png",
+		},
+	},
+
+	["seaweed"] = {
+		label = "Seaweed",
+		weight = 100,
+		stack = true,
+		close = true,
+		description = "Dried seaweed sheets for UwU Cafe.",
+		client = {
+			image = "seaweed.png",
+		},
+	},
+
+	["uwu_bowl"] = {
+		label = "UwU Bowl",
+		weight = 100,
+		stack = true,
+		close = true,
+		description = "UwU Cafe serving bowl.",
+		client = {
+			image = "uwu_bowl.png",
+		},
+	},
+
 	["steeltrash"] = {
 		label = "Steel Trash",
 		weight = 200,
