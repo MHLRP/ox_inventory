@@ -821,7 +821,7 @@ return {
 			label = 'Snowball Launcher',
 			weight = 1000,
 			durability = 0.03,
-			ammoname = 'WEAPON_SNOWBALL',
+			ammoname = 'ammo-snowball',
 		},
 
 		['WEAPON_SNOWBALL'] = {
@@ -967,10 +967,10 @@ return {
 		},
 
 		['WEAPON_SKIPPY'] = {
-			label = 'CyberHeX 1732 Arms',
-			weight = 700,
-			durability = 0.2,
-			ammoname = 'ammo-9',
+			label = 'Skippy',
+			weight = 3000,
+			durability = 0.1,
+			ammoname = 'ammo-45',
 		},
 
 		['WEAPON_SILVER'] = {
@@ -983,6 +983,13 @@ return {
 		['WEAPON_MASAMUNE'] = {
 			label = 'CyberHex 1337 Coded',
 			weight = 3000,
+			durability = 0.03,
+			ammoname = 'ammo-rifle',
+		},
+
+		['WEAPON_XENITH07'] = {
+			label = 'Xenith-07',
+			weight = 3400,
 			durability = 0.03,
 			ammoname = 'ammo-rifle',
 		},
@@ -2327,6 +2334,11 @@ return {
 	},
 
 	Ammo = {
+		['ammo-snowball'] = {
+			label = 'Snowball Ammo',
+			weight = 5,
+		},
+
 		['ammo-22'] = {
 			label = '.22 Long Rifle',
 			weight = 4,
