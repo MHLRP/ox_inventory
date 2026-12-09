@@ -136,7 +136,7 @@ return {
 
 	["extrato-menta"] = {
 		label = "Mint Extract",
-		weight = 1500,
+		weight = 100, -- was 1500 (75x = 112.5kg); match Vanilla Extract
 		degrade = 60 * 72,
 		stack = true,
 		close = true,

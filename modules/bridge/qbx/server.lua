@@ -105,10 +105,31 @@ function server.syncInventory(inv)
     end
 end
 
+-- City Hall issues physical cards (huntinglicense / fishinglicense). Shop gates use metadata keys.
+local licenseItems = {
+    hunting = 'huntinglicense',
+    fishing = 'fishinglicense',
+}
+
 ---@diagnostic disable-next-line: duplicate-set-field
 function server.hasLicense(inv, license)
     local player = QBX:GetPlayer(inv.id)
-    return player and player.PlayerData.metadata.licences[license]
+    if not player then return false end
+
+    local licences = player.PlayerData.metadata.licences or {}
+    if licences[license] then
+        return true
+    end
+
+    -- Accept City Hall card items and backfill metadata for existing holders
+    local itemName = licenseItems[license]
+    if itemName and Inventory.GetItemCount(inv, itemName) > 0 then
+        licences[license] = true
+        player.Functions.SetMetaData('licences', licences)
+        return true
+    end
+
+    return false
 end
 
 ---@diagnostic disable-next-line: duplicate-set-field

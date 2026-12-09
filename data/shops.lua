@@ -1794,9 +1794,9 @@ return {
 		inventory = {
 			{ name = 'hunting_guide',        price = 5,    count = 100, currency = 'money' },
 			{ name = 'huntingbait',          price = 25,   count = 75,  currency = 'money' },
-			{ name = 'WEAPON_MUSKET',        price = 2500, count = 10,  metadata = { registered = true }, license = 'weapon' },
+			{ name = 'WEAPON_MUSKET',        price = 2500, count = 10,  metadata = { registered = true }, license = 'hunting' },
 			{ name = 'ammo-musket',          price = 50,   count = 75,  currency = 'money' },
-			{ name = 'WEAPON_MARKSMANRIFLE', price = 8000, count = 5,   metadata = { registered = true }, license = 'weapon' },
+			{ name = 'WEAPON_MARKSMANRIFLE', price = 8000, count = 5,   metadata = { registered = true }, license = 'hunting' },
 			{ name = 'ammo-sniper',          price = 80,   count = 50,  currency = 'money' },
 			{ name = 'WEAPON_KNIFE',         price = 150,  count = 25,  currency = 'money' },
 			{ name = 'animal_tracker',       price = 1200, count = 15,  currency = 'money' },
