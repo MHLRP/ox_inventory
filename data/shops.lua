@@ -878,9 +878,9 @@ return {
 	},
 
 	MechanicShop = {
-		name = 'Medusa Mechanics Shop',
+		name = 'Redline Autoshop',
 		groups = {
-			['medusamechanics'] = 0
+			['redlineautos'] = 0
 		},
 		inventory = {
 			{ name = 'antilag_remover',   label = 'Antilag Remover',    price = 200,  currency = 'money' },
@@ -1693,7 +1693,7 @@ return {
 	},
 
 	Bar5 = {
-		society = "medusamechanics",
+		society = "redlineautos",
 		name = 'Bar',
 		inventory = {
 			{ name = 'beer',           price = 16,  count = 100, currency = 'money' },

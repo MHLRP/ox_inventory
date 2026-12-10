@@ -521,12 +521,12 @@ return {
 			maxZ = 32.09,
 			label = 'Open storage'
 		},
-		name = 'medusamechanics',
+		name = 'redlineautos',
 		label = 'Storage',
 		owner = false,
 		slots = 50,
 		weight = 500000,
-		groups = { ['medusamechanics'] = 0 }
+		groups = { ['redlineautos'] = 0 }
 	},
 	{
 		coords = vec3(76.894004821777, -357.32565307617, 206.3415222168),
@@ -866,14 +866,14 @@ return {
 			heading = 352.6028,
 			minZ = 29.49,
 			maxZ = 32.09,
-			label = 'Medusa Storage'
+			label = 'Redline Storage'
 		},
-		name = 'medusamechanics2',
+		name = 'redlineautos2',
 		label = 'Storage',
 		owner = false,
 		slots = 15,
 		weight = 1000000,
-		groups = { ['medusamechanics'] = 0 }
+		groups = { ['redlineautos'] = 0 }
 	},
 	{
 		coords = vec3(125.1558, -3016.5254, 7.0406),
@@ -884,14 +884,14 @@ return {
 			heading = 351.5014,
 			minZ = 29.49,
 			maxZ = 32.09,
-			label = 'Medusa Storage'
+			label = 'Redline Storage'
 		},
-		name = 'medusamechanics3',
+		name = 'redlineautos3',
 		label = 'Storage',
 		owner = false,
 		slots = 15,
 		weight = 1000000,
-		groups = { ['medusamechanics'] = 0 }
+		groups = { ['redlineautos'] = 0 }
 	},
 	{
 		coords = vec3(-598.098, -715.342, 36.302),
