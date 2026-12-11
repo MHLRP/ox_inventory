@@ -6871,11 +6871,11 @@ return {
 	},
 
 	["casino_coke"] = {
-		label = "Casino Coke",
+		label = "Casino eCola",
 		weight = 0,
 		stack = true,
 		close = false,
-		description = "Casino Kofola",
+		description = "Casino eCola",
 		client = {
 			status = { thirst = 40 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
@@ -15592,7 +15592,7 @@ return {
 			status = { thirst = 20 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
 			prop = {
-				model = 'brum_summercocktail_yellow',
+				model = 'brum_can_fantapineapple',
 				pos = vec3(0.01, 0.01, 0.06),
 				rot = vec3(5.0, 5.0, -180.5)
 			},
@@ -28283,6 +28283,46 @@ return {
 				rot = vec3(0.0, 0.0, 0.0)
 			},
 			usetime = 5000,
+		},
+	},
+	["christmas_cookies"] = {
+		label = "Mrs Claus Cookies",
+		weight = 200,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Warm holiday cookies, fresh from Rex's oven.",
+		client = {
+			image = "christmas_cookies.png",
+			status = { hunger = 30 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'prop_cs_burger_01',
+				pos = vec3(0.05, -0.02, -0.03),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+	["christmas_milkshake"] = {
+		label = "Merry Mocha Milkshake",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Chocolate, coffee and whipped cream. Very festive.",
+		client = {
+			image = "christmas_milkshake.png",
+			status = { thirst = 30 },
+			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
+			prop = {
+				model = 'prop_ecola_can',
+				pos = vec3(0.01, 0.01, 0.06),
+				rot = vec3(5.0, 5.0, -180.5)
+			},
+			usetime = 3000,
 		},
 	},
 	["vampyre_byte"] = {
