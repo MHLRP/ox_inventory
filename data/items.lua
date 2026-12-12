@@ -23460,14 +23460,6 @@ return {
 		},
 	},
 
-	["bloodraw_menu"] = {
-		label = "Blood Draw Menu",
-		weight = 5,
-		stack = true,
-		close = true,
-		description = "Blood Draw Menu.",
-	},
-
 	["blood_test"] = {
 		label = 'Blood Test Kit',
 		weight = 50,

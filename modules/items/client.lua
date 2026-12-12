@@ -93,7 +93,7 @@ Item('bandage', function(data, slot)
 	local health = GetEntityHealth(cache.ped)
 	ox_inventory:useItem(data, function(data)
 		if data then
-			exports.wasabi_ambulance:clearPlayerInjury(false)
+			exports['moonlit-ambulance']:clearPlayerInjury(false)
 			SetEntityHealth(cache.ped, math.min(maxHealth, math.floor(health + maxHealth / 12)))
 			TriggerEvent("fl:notify", "SUCCESS!", "", 'You feel better already', 5000, 2, 0)
 		end
@@ -105,7 +105,7 @@ Item('ifaks', function(data, slot)
 	local health = GetEntityHealth(cache.ped)
 	ox_inventory:useItem(data, function(data)
 		if data then
-			exports.wasabi_ambulance:clearPlayerInjury(false)
+			exports['moonlit-ambulance']:clearPlayerInjury(false)
 			SetEntityHealth(cache.ped, math.min(maxHealth, math.floor(health + maxHealth / 8)))
 			TriggerEvent("fl:notify", "SUCCESS!", "", 'You feel better already', 5000, 2, 0)
 		end
