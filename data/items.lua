@@ -9155,8 +9155,8 @@ return {
 		close = true,
 		description = nil,
 	},
-	['steriods'] = {
-		label = 'Steriods',
+	['steroids'] = {
+		label = 'Steroids',
 		weight = 200,
 		stack = false,
 		close = true,
@@ -14113,11 +14113,11 @@ return {
 	},
 
 	["blue_monroeinsurance"] = {
-		label = "Monroe Medical Insurance",
+		label = "Moonlit Medical Insurance",
 		weight = 1,
 		stack = false,
 		close = false,
-		description = "Monroe Medical insurance card — 25% off Khan and pharmacy.",
+		description = "Moonlit Medical insurance card — 25% off Khan and pharmacy.",
 	},
 
 	["red_monroeinsurance"] = {
@@ -14137,27 +14137,27 @@ return {
 	},
 
 	["monroevip1"] = {
-		label = "Monroe VIP Access 1",
+		label = "Moonlit VIP Access 1",
 		weight = 1,
 		stack = false,
 		close = false,
-		description = "VIP Access to Monroe VIP Room 1",
+		description = "VIP Access to Moonlit VIP Room 1",
 	},
 
 	["monroevip2"] = {
-		label = "Monroe VIP Access 2",
+		label = "Moonlit VIP Access 2",
 		weight = 1,
 		stack = false,
 		close = false,
-		description = "VIP Access to Monroe VIP Room 2",
+		description = "VIP Access to Moonlit VIP Room 2",
 	},
 
 	["monroevip3"] = {
-		label = "Monroe VIP Access 3",
+		label = "Moonlit VIP Access 3",
 		weight = 1,
 		stack = false,
 		close = false,
-		description = "VIP Access to Monroe VIP Room 3",
+		description = "VIP Access to Moonlit VIP Room 3",
 	},
 
 	['monroe_sandwich'] = { -- A simple sandwich for a simple day
@@ -14187,7 +14187,7 @@ return {
 		decay = true,
 		stack = true,
 		close = true,
-		description = "Monroe Trail Mix",
+		description = "Moonlit Trail Mix",
 		client = {
 			status = { hunger = 25 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
