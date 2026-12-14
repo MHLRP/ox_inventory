@@ -6677,6 +6677,319 @@ return {
 		},
 	},
 
+	--- UWU CAFE MENU
+
+	["uwu_ricebowl"] = {
+		label = "Ava-cado Rice Bowl",
+		weight = 400,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Rice, chicken, cucumber and soy sauce.",
+		client = {
+			status = { hunger = 60 },
+			anim = { dict = 'anim@eat@fork', clip = 'fork_clip' },
+			prop = {
+				model = 'prop_cs_bowl_01b',
+				pos = vec3(-0.03, 0.01, 0.05),
+				rot = vec3(0.0, 0.0, -40.0)
+			},
+			usetime = 7500,
+		},
+	},
+
+	["uwu_omurice"] = {
+		label = "The Quiet-Purr Omurice",
+		weight = 400,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Fluffy egg over ketchup fried rice.",
+		client = {
+			status = { hunger = 60 },
+			anim = { dict = 'anim@eat@fork', clip = 'fork_clip' },
+			prop = {
+				model = 'prop_cs_bowl_01b',
+				pos = vec3(-0.03, 0.01, 0.05),
+				rot = vec3(0.0, 0.0, -40.0)
+			},
+			usetime = 7500,
+		},
+	},
+
+	["uwu_dumplings"] = {
+		label = "Heart to Heart Dumplings",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Handmade dumplings with soy sauce.",
+		client = {
+			status = { hunger = 55 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'dh_nuggets',
+				pos = vec3(0.00, 0.01, -0.00),
+				rot = vec3(150.0, 340.0, 170.0)
+			},
+			usetime = 6000,
+		},
+	},
+
+	["uwu_onigiri"] = {
+		label = "Love-Note Onigiri Duo",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Two seaweed-wrapped rice balls with hoisin.",
+		client = {
+			status = { hunger = 35 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'prop_cs_burger_01',
+				pos = vec3(0.05, -0.02, -0.03),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_empanada"] = {
+		label = "Rising Resurgir Empanada",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Flaky pastry with guava and cream cheese.",
+		client = {
+			status = { hunger = 35 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'prop_cs_burger_01',
+				pos = vec3(0.05, -0.02, -0.03),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_bestiebites"] = {
+		label = "Bestie Bites",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Tempura broccoli and cheddar bites.",
+		client = {
+			status = { hunger = 35 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'dh_nuggets',
+				pos = vec3(0.00, 0.01, -0.00),
+				rot = vec3(150.0, 340.0, 170.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_shortcake"] = {
+		label = "Sweet-Whisper Shortcake",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Strawberry shortcake with whipped cream.",
+		client = {
+			status = { hunger = 30 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'prop_cs_burger_01',
+				pos = vec3(0.05, -0.02, -0.03),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_flan"] = {
+		label = "Caramel Purr-Flan",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Flan Napolitano with caramel.",
+		client = {
+			status = { hunger = 30 },
+			anim = { dict = 'anim@eat@fork', clip = 'fork_clip' },
+			prop = {
+				model = 'prop_cs_bowl_01b',
+				pos = vec3(-0.03, 0.01, 0.05),
+				rot = vec3(0.0, 0.0, -40.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_taiyaki"] = {
+		label = "Gentle Brook Taiyaki",
+		weight = 200,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Fish-shaped ube and cream cheese pastry.",
+		client = {
+			status = { hunger = 30 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'dh_nuggets',
+				pos = vec3(0.00, 0.01, -0.00),
+				rot = vec3(150.0, 340.0, 170.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_cinnabytes"] = {
+		label = "Minnie's Mini Cinnabytes",
+		weight = 150,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Synthetic cinnamon bites. Should only be consumed by cyborgs.",
+		client = {
+			status = { hunger = 50 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'dh_nuggets',
+				pos = vec3(0.00, 0.01, -0.00),
+				rot = vec3(150.0, 340.0, 170.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_nanonori"] = {
+		label = "Nano-Nori Sushi Bites",
+		weight = 150,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Synthetic sushi bites. Should only be consumed by cyborgs.",
+		client = {
+			status = { hunger = 50 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'dh_nuggets',
+				pos = vec3(0.00, 0.01, -0.00),
+				rot = vec3(150.0, 340.0, 170.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_puppuccino"] = {
+		label = "Pup-puccino / Kitty-puccino",
+		weight = 150,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Whipped cream treat for your furry companion.",
+		client = {
+			status = { hunger = 10 },
+			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
+			prop = {
+				model = 'apa_prop_cs_plastic_cup_01',
+				pos = vec3(0.0, 0.0, 0.0),
+				rot = vec3(0.0, 0.0, 130.0)
+			},
+			usetime = 4000,
+		},
+	},
+
+	["uwu_shrimpbites"] = {
+		label = "Shrimp & Sweet Potato Bites",
+		weight = 150,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Shrimp and ube bites for your furry companion.",
+		client = {
+			status = { hunger = 15 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'dh_nuggets',
+				pos = vec3(0.00, 0.01, -0.00),
+				rot = vec3(150.0, 340.0, 170.0)
+			},
+			usetime = 4000,
+		},
+	},
+
+	["uwu_horchata"] = {
+		label = "Whisper-Warm Horchata",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Rice milk with cinnamon and vanilla.",
+		client = {
+			status = { thirst = 40 },
+			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
+			prop = {
+				model = 'apa_prop_cs_plastic_cup_01',
+				pos = vec3(0.0, 0.0, 0.0),
+				rot = vec3(0.0, 0.0, 130.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	-- Buffed drinks: consumed through moonlit-consumables (no client.status here)
+	["uwu_matchalatte"] = {
+		label = "Meow-nerva's Matcha Latte",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Matcha latte with vanilla syrup.",
+	},
+
+	["uwu_hotcocoa"] = {
+		label = "Silent-Hug Hot Cocoa",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Mexican hot chocolate with marshmallows.",
+	},
+
+	["uwu_coffee"] = {
+		label = "UwU Coffee",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "House coffee with milk and sugar cubes.",
+	},
+
 	["steeltrash"] = {
 		label = "Steel Trash",
 		weight = 200,
@@ -7616,7 +7929,7 @@ return {
 
 	["briefcase"] = {
 		label = "Briefcase",
-		weight = 1000,
+		weight = 10,
 		stack = false,
 		close = true,
 		description = "If you lose this, you're gonna be sorry",
@@ -7629,7 +7942,6 @@ return {
 			},
 			disable = { move = true, car = true, combat = true },
 		},
-
 		buttons = {
 			{
 				label = 'Place',
@@ -7979,8 +8291,11 @@ return {
 		weight = 5,
 		stack = false,
 		close = true,
+		consume = 0, -- usable stash bag; do not delete on use
 		description = "A medical bag used by paramedics, containing essential supplies for emergency care.",
-
+		server = {
+			export = 'moonlit-bags.useBagItem',
+		},
 		buttons = {
 			{
 				label = 'Place',
@@ -8022,13 +8337,6 @@ return {
 		close = false,
 		description =
 		'Epinephrine, also known as adrenaline, is both a neurotransmitter and a hormone. It plays an important role in your bodys fight-or-flight response.',
-	},
-
-	['medbag'] = {
-		label = 'Medical Bag',
-		weight = 165,
-		stack = false,
-		close = true,
 	},
 
 	['tweezers'] = {
@@ -9154,6 +9462,13 @@ return {
 		stack = true,
 		close = true,
 		description = nil,
+	},
+	['valium'] = {
+		label = 'Valium',
+		weight = 200,
+		stack = true,
+		close = true,
+		description = 'Prescription sedative for anxiety and muscle spasms.',
 	},
 	['steroids'] = {
 		label = 'Steroids',
@@ -11651,11 +11966,11 @@ return {
 	},
 
 	['doxallin'] = {
-		label = 'Doxallin',
+		label = 'Doxacillin',
 		weight = 150,
 		stack = true,
 		close = true,
-		description = 'Antibiotic medication',
+		description = 'Doxacillin — antibiotic treatment for COVID. 100% cure chance with long immunity.',
 	},
 
 	['loprexin'] = {
@@ -15656,9 +15971,9 @@ return {
 		decay = true,
 		stack = true,
 		close = true,
-		description = "",
+		description = "A light bar snack — not a full meal.",
 		client = {
-			status = { hunger = 60 },
+			status = { hunger = 15 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = {
 				model = 'prop_taco_02',

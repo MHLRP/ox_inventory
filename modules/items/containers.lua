@@ -56,7 +56,7 @@ setContainerProperties('wallet', {
 setContainerProperties('briefcase', {
 	slots = 10,
 	maxWeight = 7500,
-	whitelist = { 'money','certificate','cwnote','cwnotepad','rentalpapers','printerdocument','laptop','keeptablet', 'filled_evidence_bag', 'empty_evidence_bag', 'recoveredbullet', 'bulletcasings' }	
+	whitelist = { 'money','certificate','cwnote','cwnotepad','rentalpapers','printerdocument','laptop','keeptablet', 'filled_evidence_bag', 'empty_evidence_bag', 'recoveredbullet', 'bulletcasings' }
 })
 
 setContainerProperties('rextakeoutbag', {
