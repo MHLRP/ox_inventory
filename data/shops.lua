@@ -3332,6 +3332,43 @@ return {
 		}
 	},
 
+	FoodTruck = {
+		name = 'Food Truck',
+		inventory = {
+			{ name = 'sandwich', price = 15, count = 75,  currency = 'money' },
+			{ name = 'hotdog',   price = 18, count = 75,  currency = 'money' },
+			{ name = 'cola',     price = 12, count = 100, currency = 'money' },
+			{ name = 'sprunk',   price = 12, count = 100, currency = 'money' },
+			{ name = 'water',    price = 10, count = 100, currency = 'money' },
+		},
+		targets = {
+			{
+				ped = `csb_burgerdrug`,
+				scenario = 'WORLD_HUMAN_STAND_MOBILE',
+				loc = vec3(451.8112, -808.7198, 27.0095),
+				heading = 268.3170,
+			}
+		}
+	},
+
+	ComicShop = {
+		name = 'Comic Shop',
+		inventory = {
+			{ name = 'pacific_blueprints', price = 10, count = 75, currency = 'money' },
+			{ name = 'lscardbook_black',   price = 50, count = 25, currency = 'money' },
+			{ name = 'lscardbook_blue',    price = 50, count = 25, currency = 'money' },
+			{ name = 'lscardbook_green',   price = 50, count = 25, currency = 'money' },
+			{ name = 'lscardbook_yellow',  price = 50, count = 25, currency = 'money' },
+		},
+		targets = {
+			{
+				ped = `ig_screen_writer`,
+				scenario = 'PROP_HUMAN_SEAT_CHAIR',
+				loc = vec3(448.4933, -803.9669, 26.4082),
+				heading = 359.9988,
+			}
+		}
+	},
 
 	--[[VendingMachineDrinks = {
 		name = 'Vending Machine',

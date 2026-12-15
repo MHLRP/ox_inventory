@@ -9033,7 +9033,7 @@ return {
 		durability = true,
 		description = 'Handheld radio.',
 		client = {
-			event = 'mm_radio:client:use',
+			event = 'moonlit-radio:client:use',
 		}
 	},
 
@@ -9042,7 +9042,7 @@ return {
 		weight = 500,
 		allowArmed = true,
 		client = {
-			event = 'mm_radio:client:usejammer'
+			event = 'moonlit-radio:client:usejammer'
 		}
 	},
 
