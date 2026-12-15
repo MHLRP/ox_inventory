@@ -8291,18 +8291,10 @@ return {
 		weight = 5,
 		stack = false,
 		close = true,
-		consume = 0, -- usable stash bag; do not delete on use
+		consume = 0, -- placeable stash bag; do not delete on use
 		description = "A medical bag used by paramedics, containing essential supplies for emergency care.",
-		server = {
-			export = 'moonlit-bags.useBagItem',
-		},
-		buttons = {
-			{
-				label = 'Place',
-				action = function(slot)
-					exports['qb-smallresources']:placeDropItem(slot)
-				end,
-			},
+		client = {
+			event = 'moonlit-bags:client:placeBag',
 		},
 	},
 
