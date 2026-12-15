@@ -7398,7 +7398,7 @@ return {
 		close = true,
 		description = "A portable car radio system",
 		client = {
-			export = "moonlit-radio.useRadio"
+			export = "moonlit-carradio.useRadio"
 		}
 	},
 
