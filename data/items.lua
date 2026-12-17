@@ -8334,8 +8334,11 @@ return {
 	['tweezers'] = {
 		label = 'Tweezers',
 		weight = 2,
-		stack = true,
+		stack = false,
 		close = true,
+		durability = true,
+		consume = 0.2, -- 20% per use → 5 uses
+		decay = true,  -- remove when durability hits 0
 	},
 
 	['suturekit'] = {
@@ -28751,4 +28754,11 @@ return {
 		description = 'Repairs a RotorBrawl battle top',
 	},
 
+	['spa_membership'] = {
+		label = 'Spa Visitor Key',
+		weight = 0,
+		stack = false,
+		close = true,
+		description = 'Red Lotus Spa',
+	},
 }
