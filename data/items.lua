@@ -298,7 +298,7 @@ return {
 
 	["pacote-acucar"] = {
 		label = "Sugar Pack",
-		weight = 1500,
+		weight = 10,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -674,7 +674,7 @@ return {
 
 	["leite-condensado"] = {
 		label = "Condensed Milk",
-		weight = 1500,
+		weight = 10,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -778,7 +778,7 @@ return {
 
 	["pacote-leite"] = {
 		label = "Milk Pack",
-		weight = 1500,
+		weight = 15,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -2222,7 +2222,7 @@ return {
 
 	["milkshake-morango"] = {
 		label = "Strawberry Milkshake",
-		weight = 1000,
+		weight = 100,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2281,7 +2281,7 @@ return {
 
 	["milkshake-chocolate"] = {
 		label = "Chocolate Milkshake",
-		weight = 1000,
+		weight = 100,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2435,7 +2435,7 @@ return {
 
 	['milk'] = { -- milky milky milky
 		label = 'Milk Carton',
-		weight = 500,
+		weight = 10,
 		degrade = 60 * 48,
 		decay = true,
 		stack = true,
@@ -17008,7 +17008,7 @@ return {
 
 	["bmilk"] = {
 		label = "Bottled Milk",
-		weight = 1000,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Bottled Milk",
