@@ -171,4 +171,9 @@ setContainerProperties('valentinesbag', {
 	maxWeight = 15000,
 })
 
+setContainerProperties('paramedicbag', {
+	slots = 50,
+	maxWeight = 50000,
+})
+
 return containers

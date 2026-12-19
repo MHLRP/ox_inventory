@@ -8416,12 +8416,8 @@ return {
 		label = "Paramedic bag",
 		weight = 5,
 		stack = false,
-		close = true,
-		consume = 0, -- placeable stash bag; do not delete on use
+		close = false,
 		description = "A medical bag used by paramedics, containing essential supplies for emergency care.",
-		client = {
-			event = 'moonlit-bags:client:placeBag',
-		},
 	},
 
 	["firstaid"] = {
