@@ -9320,7 +9320,7 @@ return {
 		consume = 0,
 		description = "A pair of handcuffs.",
 		client = {
-			export = 'qb-policejob.handcuffs'
+			export = 'moonlit-policejob.handcuffs'
 		}
 	},
 
@@ -15536,7 +15536,7 @@ return {
 		consume = 0,
 		description = "Set them free !",
 		client = {
-			export = 'qb-policejob.cuffkeys',
+			export = 'moonlit-policejob.cuffkeys',
 			disable = { move = false, car = false, combat = false },
 		}
 	},
@@ -15549,7 +15549,7 @@ return {
 		consume = 0,
 		description = "Comes in handy when you want to cut zipties..",
 		client = {
-			export = 'qb-policejob.cuffkeys',
+			export = 'moonlit-policejob.cuffkeys',
 			disable = { move = false, car = false, combat = false },
 		}
 
@@ -15636,7 +15636,7 @@ return {
 		consume = 0,
 		description = "Comes in handy when people misbehave. Maybe it can be used for something else?",
 		client = {
-			export = 'qb-policejob.handcuffs'
+			export = 'moonlit-policejob.handcuffs'
 		}
 	},
 
@@ -15662,7 +15662,7 @@ return {
 		close = true,
 		description = "Wanna cut some metal items ?",
 		client = {
-			export = 'qb-policejob.cuffkeys'
+			export = 'moonlit-policejob.cuffkeys'
 		}
 	},
 

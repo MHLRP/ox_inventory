@@ -1213,7 +1213,7 @@ RegisterCommand('weaponstacktrace', function()
 	print("\nCHECKING RESOURCES FOR WEAPON INTERFERENCE:")
 	local resources = {
 		"ox_inventory",
-		"qb-policejob",
+		"moonlit-policejob",
 		"cybernetics",
 		"moonlit-hunting",
 		"moonlit-greenzones",
