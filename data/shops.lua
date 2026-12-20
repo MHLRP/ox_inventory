@@ -3437,6 +3437,7 @@ return {
 			{ name = 'onion_seed',       price = 12 },
 			{ name = 'watermelon_seed',  price = 22 },
 			{ name = 'pumpkin_seed',     price = 20 },
+			{ name = 'chicken_feed',     price = 3 },
 			{ name = 'beehive',          price = 12500 },
 			{ name = 'beehive_rustic',   price = 12500 },
 			{ name = 'queen_bee',        price = 1000 },
