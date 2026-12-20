@@ -2399,6 +2399,20 @@ return {
 		}
 	},
 
+	spa_menu = {
+		name = 'Spa Menu',
+		inventory = {
+			{ name = 'spa_menu', price = 0 },
+		},
+		locations = {
+			vec3(-648.192, -170.045, 37.251)
+		},
+		targets = {
+			{ loc = vec3(-648.192, -170.045, 37.251), length = 0.6, width = 0.5, heading = 3.02, minZ = 28.2, maxZ = 28.6, distance = 2 }
+
+		}
+	},
+
 	afterlitemenu = {
 		name = 'Afterlite Menu',
 		inventory = {

@@ -5900,6 +5900,14 @@ return {
 		description = "Burgershot Menu.",
 	},
 
+    ["spa_menu"] = {	 			
+	label = "Spa Menu",
+	weight = 5,
+	stack = true,
+	close = true,
+	description = "Spa Menu.",
+    },	
+
 	["bahamamamas_menu"] = {
 		label = "Bahama Mamas Menu",
 		weight = 5,
