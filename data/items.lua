@@ -28926,7 +28926,7 @@ return {
 		description = "A floral white-bean wagashi.",
 		client = {
 			image = "scarlet_bloom.png",
-			status = { hunger = 25 },
+			status = { hunger = 30 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 5000,
@@ -28942,7 +28942,7 @@ return {
 		description = "Hibiscus and lychee iced cocktail.",
 		client = {
 			image = "crimson_lotus.png",
-			status = { thirst = 30 },
+			status = { thirst = 35 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
 			prop = { model = 'prop_plastic_cup_02', pos = vec3(0.01, 0.01, 0.06), rot = vec3(5.0, 5.0, -180.5) },
 			usetime = 4000,
@@ -28958,7 +28958,7 @@ return {
 		description = "Cucumber melon cooler.",
 		client = {
 			image = "emerald_dew.png",
-			status = { thirst = 30 },
+			status = { thirst = 35 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
 			prop = { model = 'prop_plastic_cup_02', pos = vec3(0.01, 0.01, 0.06), rot = vec3(5.0, 5.0, -180.5) },
 			usetime = 4000,
@@ -28974,7 +28974,7 @@ return {
 		description = "Chilled noodles with green onion and dipping broth.",
 		client = {
 			image = "moonlit_threads.png",
-			status = { hunger = 35 },
+			status = { hunger = 40 },
 			anim = { dict = 'anim@eat@fork', clip = 'fork_clip' },
 			prop = { model = 'prop_cs_plate_01', pos = vec3(0.0, 0.0, 0.0), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 7000,
@@ -28990,7 +28990,7 @@ return {
 		description = "White peach and grape iced drink.",
 		client = {
 			image = "moonstone.png",
-			status = { thirst = 30 },
+			status = { thirst = 35 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
 			prop = { model = 'prop_plastic_cup_02', pos = vec3(0.01, 0.01, 0.06), rot = vec3(5.0, 5.0, -180.5) },
 			usetime = 4000,
@@ -29006,7 +29006,7 @@ return {
 		description = "Deep red botanical cocktail.",
 		client = {
 			image = "higanbana.png",
-			status = { thirst = 30 },
+			status = { thirst = 35 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
 			prop = { model = 'prop_plastic_cup_02', pos = vec3(0.01, 0.01, 0.06), rot = vec3(5.0, 5.0, -180.5) },
 			usetime = 4000,
@@ -29022,7 +29022,7 @@ return {
 		description = "Shrimp tempura onigiri duo.",
 		client = {
 			image = "hidden_blossoms.png",
-			status = { hunger = 35 },
+			status = { hunger = 40 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 6000,
@@ -29038,7 +29038,7 @@ return {
 		description = "Black sesame gelatin dessert.",
 		client = {
 			image = "black_pearl.png",
-			status = { hunger = 25 },
+			status = { hunger = 30 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 5000,
@@ -29054,7 +29054,7 @@ return {
 		description = "Temari sushi trio with salmon, tuna, and cucumber.",
 		client = {
 			image = "jeweled_petals.png",
-			status = { hunger = 40 },
+			status = { hunger = 45 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 6500,
@@ -29070,7 +29070,7 @@ return {
 		description = "Crustless egg salad sandwiches.",
 		client = {
 			image = "ivory_clouds.png",
-			status = { hunger = 35 },
+			status = { hunger = 40 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_sandwich_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(150.0, 340.0, 170.0) },
 			usetime = 6000,
@@ -29086,7 +29086,7 @@ return {
 		description = "Matcha mille crepe cake.",
 		client = {
 			image = "jade_reverie.png",
-			status = { hunger = 30 },
+			status = { hunger = 35 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 5500,
@@ -29102,7 +29102,7 @@ return {
 		description = "Yuzu citrus sorbet.",
 		client = {
 			image = "liquid_sunshine.png",
-			status = { hunger = 20, thirst = 10 },
+			status = { hunger = 25, thirst = 15 },
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 5000,
