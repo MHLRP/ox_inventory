@@ -20061,6 +20061,22 @@ return {
 		description = "Get to quick drawin!"
 	},
 
+	["chesstable"] = {
+		label = 'Chess Table',
+		weight = 5000,
+		stack = false,
+		close = true,
+		description = "A folding chess table with two chairs."
+	},
+
+	["checkerstable"] = {
+		label = 'Checkers Table',
+		weight = 5000,
+		stack = false,
+		close = true,
+		description = "A folding checkers table with two chairs."
+	},
+
 	["frisbee"] = {
 		label = "Frisbee",
 		weight = 100,

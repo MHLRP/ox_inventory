@@ -2030,6 +2030,8 @@ return {
 			{ name = 'frisbee_b',        price = 50,   currency = 'money' },
 			{ name = 'frisbee_y',        price = 50,   currency = 'money' },
 			{ name = 'slaptable',        price = 50,   count = 40,        currency = 'money' },
+			{ name = 'chesstable',       price = 250,  count = 20,        currency = 'money' },
+			{ name = 'checkerstable',    price = 250,  count = 20,        currency = 'money' },
 			{ name = 'backpack1',        price = 250,  currency = 'money' },
 			{ name = 'backpack2',        price = 250,  currency = 'money' },
 			{ name = 'duffle1',          price = 250,  currency = 'money' },
