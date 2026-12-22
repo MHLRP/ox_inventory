@@ -20056,14 +20056,14 @@ return {
 
 	["quickdrawtable"] = {
 		label = 'Quick Draw Table',
-		weight = 2000,
+		weight = 800,
 		stack = false,
 		description = "Get to quick drawin!"
 	},
 
 	["chesstable"] = {
 		label = 'Chess Table',
-		weight = 5000,
+		weight = 500,
 		stack = false,
 		close = true,
 		description = "A folding chess table with two chairs."
@@ -20071,7 +20071,7 @@ return {
 
 	["checkerstable"] = {
 		label = 'Checkers Table',
-		weight = 5000,
+		weight = 500,
 		stack = false,
 		close = true,
 		description = "A folding checkers table with two chairs."
