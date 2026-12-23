@@ -6191,18 +6191,10 @@ return {
 		stack = true,
 		close = true,
 		consume = 0,
-		description = "Engagement Ring",
-		client = {
-			anim = { dict = 'ultra@propose', clip = 'propose', flag = 49 },
-			prop = {
-				model = 'ultra_ringcase', -- need badge props repo
-				pos = vec3(0.0980, 0.0200, -0.0540),
-				rot = vec3(-138.6571, 4.4141, -79.3552),
-				bone = 28422
-			},
-			disable = { move = false, car = false, combat = false },
-			usetime = 8000,
-		}
+		description = "Use it near the one you love to propose.",
+		server = {
+			export = 'moonlit-marriage.useItem',
+		},
 	},
 
 	["weddingring"] = {
@@ -6212,6 +6204,58 @@ return {
 		close = true,
 		consume = 0,
 		description = "It's the real deal!",
+		server = {
+			export = 'moonlit-marriage.useItem',
+		},
+	},
+
+	-- moonlit-marriage
+	["marriage_certificate"] = {
+		label = "Marriage Certificate",
+		weight = 200,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "An official marriage certificate.",
+		server = {
+			export = 'moonlit-marriage.useItem',
+		},
+	},
+
+	["wedding_bouquet"] = {
+		label = "Wedding Bouquet",
+		weight = 200,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "A beautiful bridal bouquet. Use to hold it, throw it for luck.",
+		server = {
+			export = 'moonlit-marriage.useItem',
+		},
+	},
+
+	["wedding_invitation"] = {
+		label = "Wedding Invitation",
+		weight = 200,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Your editable wedding invitation. Hand copies out to guests.",
+		server = {
+			export = 'moonlit-marriage.useItem',
+		},
+	},
+
+	["wedding_invite"] = {
+		label = "Wedding Invite",
+		weight = 200,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "You're invited to a wedding!",
+		server = {
+			export = 'moonlit-marriage.useItem',
+		},
 	},
 
 	["golddiamondring"] = {
