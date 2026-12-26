@@ -2679,12 +2679,13 @@ return {
 	GroceryStore4 = {
 		name = 'Grocery Store',
 		inventory = {
-			{ name = 'orange', price = 20, count = 75, currency = 'money' },
-			{ name = 'banana', price = 12, count = 75, currency = 'money' },
-			{ name = 'grape',  price = 12, count = 75, currency = 'money' },
-			{ name = 'apple',  price = 20, count = 75, currency = 'money' },
-			{ name = 'lemon',  price = 20, count = 75, currency = 'money' },
-			{ name = 'lime',   price = 20, count = 75, currency = 'money' },
+			{ name = 'orange',      price = 20, count = 75, currency = 'money' },
+			{ name = 'banana',      price = 12, count = 75, currency = 'money' },
+			{ name = 'grape',       price = 12, count = 75, currency = 'money' },
+			{ name = 'apple',       price = 20, count = 75, currency = 'money' },
+			{ name = 'lemon',       price = 20, count = 75, currency = 'money' },
+			{ name = 'lime',        price = 20, count = 75, currency = 'money' },
+			{ name = 'snr_avocado', price = 10, count = 75, currency = 'money' },
 		},
 		locations = {
 			vec3(2706.361, 3342.242, 57.114),
