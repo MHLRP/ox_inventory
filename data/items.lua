@@ -7168,6 +7168,166 @@ return {
 		description = "House coffee with milk and sugar cubes.",
 	},
 
+	["uwu_beansberrybowl"] = {
+		label = "Beans Berry Bowl",
+		weight = 300,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Smoothie bowl with banana, blueberry, pistachio, and honey.",
+		client = {
+			status = { hunger = 40, thirst = 15 },
+			anim = { dict = 'anim@eat@fork', clip = 'fork_clip' },
+			prop = {
+				model = 'prop_cs_bowl_01b',
+				pos = vec3(-0.03, 0.01, 0.05),
+				rot = vec3(0.0, 0.0, -40.0)
+			},
+			usetime = 6000,
+		},
+	},
+
+	["uwu_minniesalfredo"] = {
+		label = "Minnies Warm Alfredo",
+		weight = 400,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Warm fettuccine with mushroom, garlic, parmesan, and cream.",
+		client = {
+			status = { hunger = 60 },
+			anim = { dict = 'anim@eat@fork', clip = 'fork_clip' },
+			prop = {
+				model = 'prop_cs_bowl_01b',
+				pos = vec3(-0.03, 0.01, 0.05),
+				rot = vec3(0.0, 0.0, -40.0)
+			},
+			usetime = 7500,
+		},
+	},
+
+	["uwu_appletart"] = {
+		label = "Golden Amber Apple Tart",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Buttery apple tart with cinnamon.",
+		client = {
+			status = { hunger = 30 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'prop_cs_burger_01',
+				pos = vec3(0.05, -0.02, -0.03),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_savorywrap"] = {
+		label = "Sweet-Soul Savory Wrap",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Chicken, avocado, lettuce, and tomato wrapped in a tortilla.",
+		client = {
+			status = { hunger = 55 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = {
+				model = 'prop_taco_02',
+				pos = vec3(0.05, -0.02, -0.03),
+				rot = vec3(150.0, 340.0, 170.0)
+			},
+			usetime = 6000,
+		},
+	},
+
+	["uwu_cucumberwater"] = {
+		label = "Cucumber Water",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Chilled water with cucumber, lemon, and ice.",
+		client = {
+			status = { thirst = 40 },
+			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
+			prop = {
+				model = 'apa_prop_cs_plastic_cup_01',
+				pos = vec3(0.0, 0.0, 0.0),
+				rot = vec3(0.0, 0.0, 130.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_chamomile"] = {
+		label = "Quiet Night Chamomile",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Warm milk with lavender powder and honey.",
+		client = {
+			status = { thirst = 35 },
+			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
+			prop = {
+				model = 'p_amb_coffeecup_01',
+				pos = vec3(0.0, 0.0, 0.0),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_applecider"] = {
+		label = "Apple Cider",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Warm apple cider with cinnamon and honey.",
+		client = {
+			status = { thirst = 40 },
+			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
+			prop = {
+				model = 'p_amb_coffeecup_01',
+				pos = vec3(0.0, 0.0, 0.0),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+
+	["uwu_fizzyapplecider"] = {
+		label = "Fizzy Apple Cider",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Sparkling apple cider with cinnamon and honey.",
+		client = {
+			status = { thirst = 40 },
+			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
+			prop = {
+				model = 'p_amb_coffeecup_01',
+				pos = vec3(0.0, 0.0, 0.0),
+				rot = vec3(0.0, 0.0, 0.0)
+			},
+			usetime = 5000,
+		},
+	},
+
 	["steeltrash"] = {
 		label = "Steel Trash",
 		weight = 200,

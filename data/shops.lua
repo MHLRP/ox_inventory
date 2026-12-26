@@ -3109,6 +3109,8 @@ return {
 			{ name = 'raspberries',            price = 10, count = 75,        currency = 'money' },
 			{ name = 'raw-tofu',               price = 10, count = 75,        currency = 'money' },
 			{ name = 'pasta',                  price = 10, count = 75,        currency = 'money' },
+			{ name = 'fettuccine',             price = 10, count = 75,        currency = 'money' },
+			{ name = 'snr_avocado',            price = 10, count = 75,        currency = 'money' },
 			{ name = 'rice',                   price = 10, count = 75,        currency = 'money' },
 			{ name = 'riceflour',              price = 10, count = 75,        currency = 'money' },
 			{ name = 'soysauce',               price = 10, count = 75,        currency = 'money' },
