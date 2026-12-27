@@ -73,7 +73,7 @@ return {
 
 	["frasco-nutela"] = {
 		label = "Jar of Nutta",
-		weight = 50,
+		weight = 15,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -82,7 +82,7 @@ return {
 
 	["frango"] = {
 		label = "Chicken",
-		weight = 100,
+		weight = 20,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -91,7 +91,7 @@ return {
 
 	["pacote-farinha"] = {
 		label = "Flour Package",
-		weight = 1500,
+		weight = 40,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -100,7 +100,7 @@ return {
 
 	["grape"] = {
 		label = "Grapes",
-		weight = 100,
+		weight = 10,
 		decay = true,
 		degrade = 60 * 72,
 		stack = true,
@@ -129,7 +129,7 @@ return {
 	-- Japanese / botanical kitchen ingredients (images added Dec 2026)
 	["green_onion"] = {
 		label = "Green Onion",
-		weight = 50,
+		weight = 5,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -139,7 +139,7 @@ return {
 	},
 	["yuzu"] = {
 		label = "Yuzu",
-		weight = 80,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -149,7 +149,7 @@ return {
 	},
 	["hibiscus"] = {
 		label = "Hibiscus",
-		weight = 40,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -159,7 +159,7 @@ return {
 	},
 	["lychee"] = {
 		label = "Lychee",
-		weight = 60,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -169,7 +169,7 @@ return {
 	},
 	["pomegranate"] = {
 		label = "Pomegranate",
-		weight = 120,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -179,7 +179,7 @@ return {
 	},
 	["red_shiso"] = {
 		label = "Red Shiso",
-		weight = 30,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -189,7 +189,7 @@ return {
 	},
 	["peach"] = {
 		label = "White Peach",
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -199,7 +199,7 @@ return {
 	},
 	["melon"] = {
 		label = "Japanese Melon",
-		weight = 200,
+		weight = 25,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -209,7 +209,7 @@ return {
 	},
 	["white_bean_paste"] = {
 		label = "White Bean Paste",
-		weight = 150,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -219,7 +219,7 @@ return {
 	},
 	["black_sesame_seeds"] = {
 		label = "Black Sesame Seeds",
-		weight = 80,
+		weight = 5,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -229,7 +229,7 @@ return {
 	},
 	["gelatin"] = {
 		label = "Gelatin",
-		weight = 50,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Gelatin powder and sheets for desserts.",
@@ -237,7 +237,7 @@ return {
 	},
 	["rice_vinegar"] = {
 		label = "Rice Vinegar",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Mild rice vinegar for sushi and dressings.",
@@ -245,7 +245,7 @@ return {
 	},
 	["food_coloring"] = {
 		label = "Food Coloring",
-		weight = 40,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Food coloring droppers for pastry work.",
@@ -262,7 +262,7 @@ return {
 
 	["extrato-menta"] = {
 		label = "Mint Extract",
-		weight = 100, -- was 1500 (75x = 112.5kg); match Vanilla Extract
+		weight = 5, -- was 1500 (75x = 112.5kg); match Vanilla Extract
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -281,7 +281,7 @@ return {
 
 	["bakingsoda"] = {
 		label = "Baking Soda",
-		weight = 200,
+		weight = 10,
 		stack = true,
 		close = false,
 		description = "Household Baking Soda!",
@@ -298,7 +298,7 @@ return {
 
 	["pacote-acucar"] = {
 		label = "Sugar Pack",
-		weight = 10,
+		weight = 5,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -645,7 +645,7 @@ return {
 
 	["cupcake-limao"] = {
 		label = "Lemon Cupcake",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -693,7 +693,7 @@ return {
 
 	["pacote-natas"] = {
 		label = "Package of Cream",
-		weight = 1500,
+		weight = 20,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -702,7 +702,7 @@ return {
 
 	["caixa-morangos"] = {
 		label = "Strawberries Box",
-		weight = 1500,
+		weight = 15,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -711,7 +711,7 @@ return {
 
 	["cupcake-chocolate"] = {
 		label = "Chocolate Cupcake",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -740,7 +740,7 @@ return {
 
 	["barra-manteiga"] = {
 		label = "Butter Bar",
-		weight = 1500,
+		weight = 25,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -787,7 +787,7 @@ return {
 
 	["caixa-amoras"] = {
 		label = "Box of Blackberries",
-		weight = 1500,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -806,7 +806,7 @@ return {
 
 	["lollipop1"] = {
 		label = "Lolli Pop (Red)",
-		weight = 1000,
+		weight = 5,
 		decay = true,
 		stack = true,
 		close = true,
@@ -835,7 +835,7 @@ return {
 
 	["bubble-menta"] = {
 		label = "Mint Bubble Tea",
-		weight = 1000,
+		weight = 40,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -875,7 +875,7 @@ return {
 
 	["pastel-frango"] = {
 		label = "Chicken Pastel",
-		weight = 1000,
+		weight = 20,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -912,7 +912,7 @@ return {
 
 	["egobar"] = {
 		label = "NeuroByte Bar",
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -931,7 +931,7 @@ return {
 
 	["bubble-amora"] = {
 		label = "Blackberry Bubble Tea",
-		weight = 1000,
+		weight = 40,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -961,7 +961,7 @@ return {
 
 	["extrato-baunilha"] = {
 		label = "Vanilla Extract",
-		weight = 100,
+		weight = 5,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -970,7 +970,7 @@ return {
 
 	["cupcake-morango"] = {
 		label = "Strawberry Cupcake",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -999,7 +999,7 @@ return {
 
 	["cupcake-strawberrychocolate"] = {
 		label = "Strawberry Chocolate Cupcake",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1029,7 +1029,7 @@ return {
 
 	["pacote-oreo"] = {
 		label = "Happy Crunchy Pack",
-		weight = 150,
+		weight = 15,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -1038,7 +1038,7 @@ return {
 
 	["panqueca-oreo"] = {
 		label = "Oreo Pancake",
-		weight = 1000,
+		weight = 20,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -1047,7 +1047,7 @@ return {
 
 	["gelado-chocolate"] = {
 		label = "Chocolate Icecream Sandwich",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1076,7 +1076,7 @@ return {
 
 	["crisps"] = {
 		label = "Phat Chips",
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1095,7 +1095,7 @@ return {
 
 	["hamburger"] = {
 		label = "Hamburger",
-		weight = 1000,
+		weight = 30,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -1113,7 +1113,7 @@ return {
 
 	["panqueca-nutela"] = {
 		label = "Nutella Pancake",
-		weight = 1000,
+		weight = 20,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -1122,7 +1122,7 @@ return {
 
 	["muffin-chocolate"] = {
 		label = "Chocolate Muffin",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -1160,7 +1160,7 @@ return {
 
 	['sandwich'] = { -- A simple sandwich for a simple day
 		label = 'Sandwich',
-		weight = 350,
+		weight = 25,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1404,7 +1404,7 @@ return {
 
 	['mustard'] = {
 		label = 'Mustard',
-		weight = 300,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1429,7 +1429,7 @@ return {
 
 	['ketchup'] = {
 		label = 'Ketchup',
-		weight = 500,
+		weight = 25,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1704,7 +1704,7 @@ return {
 
 	['apple'] = { -- Apple good
 		label = 'Apple',
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1734,7 +1734,7 @@ return {
 
 	['banana'] = { -- banana good
 		label = 'Banana',
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1763,7 +1763,7 @@ return {
 
 	['orange'] = { -- banana good
 		label = 'Orange',
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1794,7 +1794,7 @@ return {
 
 	["waffle-nutela"] = {
 		label = "Nutela Waffle",
-		weight = 1000,
+		weight = 20,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -1803,7 +1803,7 @@ return {
 
 	["gelado-baunilha"] = {
 		label = "Vanilla Ice Cream",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1832,7 +1832,7 @@ return {
 
 	["bubble-morango"] = {
 		label = "Strawberry Bubble Tea",
-		weight = 1000,
+		weight = 40,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -1862,7 +1862,7 @@ return {
 
 	["barra-chocolate"] = {
 		label = "Chocolate Bar",
-		weight = 1500,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2252,7 +2252,7 @@ return {
 
 	["gelado-morango"] = {
 		label = "Strawberry Icecream",
-		weight = 1000,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2329,7 +2329,7 @@ return {
 
 	["chocolate"] = {
 		label = "Chocolate",
-		weight = 100,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2360,7 +2360,7 @@ return {
 
 	["ecoladiet"] = {
 		label = "ECola Diet",
-		weight = 500,
+		weight = 50,
 		stack = true,
 		close = true,
 		description = "For all the thirsty out there",
@@ -2368,7 +2368,7 @@ return {
 
 	['water'] = {
 		label = 'Water',
-		weight = 500,
+		weight = 50,
 		stack = true,
 		close = true,
 		client = {
@@ -2392,7 +2392,7 @@ return {
 
 	["kurkakola"] = {
 		label = "Cola",
-		weight = 500,
+		weight = 50,
 		stack = true,
 		close = true,
 		description = "For all the thirsty out there",
@@ -2400,7 +2400,7 @@ return {
 
 	["sprunklight"] = {
 		label = "Sprunk Light",
-		weight = 500,
+		weight = 50,
 		stack = true,
 		close = true,
 		description = "For all the thirsty out there",
@@ -2408,7 +2408,7 @@ return {
 
 	["water_bottle"] = {
 		label = "Bottle of Water",
-		weight = 500,
+		weight = 50,
 		stack = true,
 		close = true,
 		description = "For all the thirsty out there",
@@ -2495,7 +2495,7 @@ return {
 
 	["raspberries"] = {
 		label = "Raspberries",
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2535,7 +2535,7 @@ return {
 
 	["celery"] = {
 		label = "Celery",
-		weight = 100,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2545,7 +2545,7 @@ return {
 
 	["asparagus"] = {
 		label = "Asparagus",
-		weight = 100,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2555,7 +2555,7 @@ return {
 
 	["spinach"] = {
 		label = "Spinach",
-		weight = 80,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2565,7 +2565,7 @@ return {
 
 	["garlic-bread"] = {
 		label = "Garlic Bread",
-		weight = 20,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2585,7 +2585,7 @@ return {
 
 	["italianbread"] = {
 		label = "Italian Bread",
-		weight = 300,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2625,7 +2625,7 @@ return {
 
 	["italiansausage"] = {
 		label = "Italian Sausage",
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -2979,7 +2979,7 @@ return {
 
 	["cream"] = {
 		label = "Cream",
-		weight = 250,
+		weight = 20,
 		degrade = 60 * 48,
 		decay = true,
 		stack = true,
@@ -2989,7 +2989,7 @@ return {
 
 	["cheesecurds"] = {
 		label = "Cheese Curds",
-		weight = 150,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -3213,7 +3213,7 @@ return {
 
 	["cranberries"] = {
 		label = "Cranberries",
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -3344,11 +3344,19 @@ return {
 
 	["coffee"] = {
 		label = "Coffee",
-		weight = 200,
+		weight = 25,
 		decay = true,
 		stack = true,
 		close = true,
 		description = "Pump 4 Caffeine",
+		client = {
+			image = "coffee.png",
+			status = { thirst = 35 },
+			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
+			prop = { model = 'p_amb_coffeecup_01', pos = vec3(0.0, 0.0, 0.0), rot = vec3(0.0, 0.0, 0.0) },
+			usetime = 2500,
+			cancel = true,
+		},
 
 		buttons = {
 			{
@@ -3436,7 +3444,7 @@ return {
 
 	["soda"] = {
 		label = "Soda",
-		weight = 500,
+		weight = 50,
 		stack = true,
 		close = true,
 		description = "",
@@ -3453,7 +3461,7 @@ return {
 
 	['cola'] = {
 		label = 'eCola',
-		weight = 350,
+		weight = 50,
 		decay = true,
 		stack = true,
 		close = true,
@@ -3504,7 +3512,7 @@ return {
 
 	['sprunk'] = {
 		label = 'Sprunk',
-		weight = 500,
+		weight = 50,
 		decay = true,
 		stack = true,
 		close = true,
@@ -3590,7 +3598,7 @@ return {
 
 	["beer"] = {
 		label = "Beer",
-		weight = 500,
+		weight = 50,
 		decay = true,
 		stack = true,
 		close = true,
@@ -3700,7 +3708,7 @@ return {
 
 	["vodka"] = {
 		label = "Vodka",
-		weight = 500,
+		weight = 50,
 		decay = true,
 		stack = true,
 		close = true,
@@ -3718,7 +3726,7 @@ return {
 
 	["wine"] = {
 		label = "Wine",
-		weight = 300,
+		weight = 40,
 		decay = true,
 		stack = true,
 		close = false,
@@ -3727,7 +3735,7 @@ return {
 
 	['redwinebottle'] = {
 		label = 'Red Wine',
-		weight = 300,
+		weight = 40,
 		decay = true,
 		stack = true,
 		close = false,
@@ -3736,7 +3744,7 @@ return {
 
 	['whitewinebottle'] = {
 		label = 'White Wine',
-		weight = 300,
+		weight = 40,
 		decay = true,
 		stack = true,
 		close = false,
@@ -3745,7 +3753,7 @@ return {
 
 	['emptywinebottle'] = {
 		label = 'Empty Wine Bottle',
-		weight = 100,
+		weight = 10,
 		decay = true,
 		stack = true,
 		close = false,
@@ -3754,7 +3762,7 @@ return {
 
 	["whiskey"] = {
 		label = "Whiskey",
-		weight = 500,
+		weight = 50,
 		decay = true,
 		stack = true,
 		close = true,
@@ -3844,7 +3852,7 @@ return {
 
 	['tb_tequilya'] = { -- Good ol imported beer from mexico
 		label = 'Bottle of Tequilya Tequila',
-		weight = 290,
+		weight = 40,
 		decay = true,
 		stack = true,
 		close = true,
@@ -3862,7 +3870,7 @@ return {
 
 	['vb_nogo'] = { -- Good ol imported beer from mexico
 		label = 'Bottle of Nogo Vodka',
-		weight = 290,
+		weight = 40,
 		decay = true,
 		stack = true,
 		close = true,
@@ -3880,7 +3888,7 @@ return {
 
 	['wb_mount'] = { -- Good ol imported beer from mexico
 		label = 'Bottle of Mount Whiskey',
-		weight = 290,
+		weight = 40,
 		decay = true,
 		stack = true,
 		close = true,
@@ -4678,7 +4686,7 @@ return {
 	--- USABLES: Donut Boxes
 	['box_donuts_six'] = { -- idea: Player uses item to show badge prop
 		label = 'Box of Donuts',
-		weight = 2000,
+		weight = 80,
 		degrade = 60 * 72,
 		stack = true,
 		decay = true,
@@ -4698,7 +4706,7 @@ return {
 
 	['box_donuts_twelve'] = { -- idea: Player uses item to show badge prop
 		label = 'Box of Donuts',
-		weight = 2500,
+		weight = 120,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -4720,7 +4728,7 @@ return {
 
 	['box_pizza_chs'] = { -- idea: Player uses item to show badge prop
 		label = 'Box of Cheese Pizza',
-		weight = 3500,
+		weight = 100,
 		degrade = 60 * 72,
 		decay = true,
 		--consume = 0,
@@ -4740,7 +4748,7 @@ return {
 
 	['box_pizza_pep'] = { -- idea: Player uses item to show badge prop
 		label = 'Box of Pepperoni Pizza',
-		weight = 3500,
+		weight = 100,
 		degrade = 60 * 72,
 		decay = true,
 		--consume = 0,
@@ -4760,7 +4768,7 @@ return {
 
 	['box_pizza_msh'] = { -- idea: Player uses item to show badge prop
 		label = 'Box of Mushroom Pizza',
-		weight = 3500,
+		weight = 100,
 		degrade = 60 * 72,
 		decay = true,
 		--consume = 0,
@@ -4780,7 +4788,7 @@ return {
 
 	['box_pizza_mgt'] = { -- idea: Player uses item to show badge prop
 		label = 'Box of Margherita Pizza',
-		weight = 3500,
+		weight = 100,
 		degrade = 60 * 72,
 		decay = true,
 		--consume = 0,
@@ -4800,7 +4808,7 @@ return {
 
 	['box_pizza_dmt'] = { -- idea: Player uses item to show badge prop
 		label = 'Box of Double Meat Pizza',
-		weight = 3500,
+		weight = 120,
 		degrade = 60 * 72,
 		decay = true,
 		--consume = 0,
@@ -4822,7 +4830,7 @@ return {
 
 	['mre_1'] = {
 		label = 'MRE-001',
-		weight = 3500,
+		weight = 60,
 		degrade = 60 * 72,
 		decay = true,
 		stack = false,
@@ -4832,7 +4840,7 @@ return {
 
 	['mre_2'] = {
 		label = 'MRE-002',
-		weight = 3500,
+		weight = 60,
 		degrade = 60 * 72,
 		decay = true,
 		stack = false,
@@ -4842,7 +4850,7 @@ return {
 
 	['mre_3'] = {
 		label = 'MRE-003',
-		weight = 3500,
+		weight = 60,
 		degrade = 60 * 72,
 		decay = true,
 		stack = false,
@@ -4852,7 +4860,7 @@ return {
 
 	['mre_4'] = {
 		label = 'MRE-004',
-		weight = 3500,
+		weight = 60,
 		degrade = 60 * 72,
 		decay = true,
 		stack = false,
@@ -4862,7 +4870,7 @@ return {
 
 	['mre_5'] = {
 		label = 'MRE-005',
-		weight = 3500,
+		weight = 60,
 		degrade = 60 * 72,
 		decay = true,
 		stack = false,
@@ -4873,7 +4881,7 @@ return {
 	-- Main meals
 	['mre_chilimac'] = {
 		label = 'MRE - Chili Mac',
-		weight = 1250,
+		weight = 30,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -4893,7 +4901,7 @@ return {
 
 	['mre_beefstew'] = {
 		label = 'MRE - Beef Stew',
-		weight = 1250,
+		weight = 30,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -4913,7 +4921,7 @@ return {
 
 	['mre_chkenchilada'] = {
 		label = 'MRE - Chkn Enchiladas',
-		weight = 1250,
+		weight = 30,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -4933,7 +4941,7 @@ return {
 
 	['mre_veggieomelet'] = {
 		label = 'MRE - Veggie Omelet',
-		weight = 1250,
+		weight = 30,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -4953,7 +4961,7 @@ return {
 
 	['mre_chknking'] = {
 		label = 'MRE - Chicken-a-la-king',
-		weight = 1250,
+		weight = 30,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -4974,7 +4982,7 @@ return {
 	-- Supp. food
 	['mre_tmsoup'] = {
 		label = 'MRE Tom. soup',
-		weight = 1250,
+		weight = 25,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -4994,7 +5002,7 @@ return {
 
 	['mre_corn'] = {
 		label = 'MRE Canned Corn',
-		weight = 1250,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -5014,7 +5022,7 @@ return {
 
 	['mre_bread'] = {
 		label = 'MRE Bread',
-		weight = 1250,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -5968,7 +5976,7 @@ return {
 
 	["buffalo_sauce"] = {
 		label = "Buffalo Sauce",
-		weight = 100,
+		weight = 20,
 		stack = true,
 		close = true,
 		description = "Spicy buffalo sauce",
@@ -5979,7 +5987,7 @@ return {
 
 	["jalapenos"] = {
 		label = "Jalapeños",
-		weight = 50,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Fresh sliced jalapeño peppers",
@@ -5990,7 +5998,7 @@ return {
 
 	["ranch"] = {
 		label = "Ranch Dressing",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Cool ranch for dipping",
@@ -6001,7 +6009,7 @@ return {
 
 	["popcorn_kernels"] = {
 		label = "Popcorn Kernels",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Raw popcorn kernels",
@@ -6012,7 +6020,7 @@ return {
 
 	["caramel"] = {
 		label = "Caramel",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Sweet caramel sauce",
@@ -6808,7 +6816,7 @@ return {
 
 	["latte-uwu"] = {
 		label = "Latte",
-		weight = 1000,
+		weight = 40,
 		stack = true,
 		close = true,
 		description = "",
@@ -6816,7 +6824,7 @@ return {
 
 	["cafe-uwu"] = {
 		label = "Café",
-		weight = 1000,
+		weight = 40,
 		stack = true,
 		close = true,
 		description = "",
@@ -6824,7 +6832,7 @@ return {
 
 	["square_yams"] = {
 		label = "Ube",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Purple ube / square yams for UwU Cafe.",
@@ -6835,7 +6843,7 @@ return {
 
 	["seaweed"] = {
 		label = "Seaweed / Nori",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Dried nori seaweed sheets for sushi and cooking.",
@@ -10013,7 +10021,7 @@ return {
 
 	["leancup"] = {
 		label = "Empty Cup",
-		weight = 100,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "This should be a sin go fill this up!",
@@ -13566,7 +13574,7 @@ return {
 
 	['raw_meat'] = {
 		label = 'Raw Meat',
-		weight = 160,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -13574,7 +13582,7 @@ return {
 
 	['rawduck'] = {
 		label = 'Raw Duck',
-		weight = 200,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -13675,7 +13683,7 @@ return {
 
 	["veal_meat"] = {
 		label = "Veal Meat",
-		weight = 100,
+		weight = 20,
 		stack = true,
 		close = false,
 		description = "",
@@ -14851,7 +14859,7 @@ return {
 
 	['monroe_blueberryyogurt'] = {
 		label = "Blackberry Bubble Tea",
-		weight = 1000,
+		weight = 40,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -15894,7 +15902,7 @@ return {
 
 	["burger-bun"] = {
 		label = "Burger Bun",
-		weight = 100,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -15907,7 +15915,7 @@ return {
 
 	["hotdog-bun"] = {
 		label = "Hotdog Bun",
-		weight = 80,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16012,7 +16020,7 @@ return {
 
 	["burger-mshakeformula"] = {
 		label = "Milkshake Formula",
-		weight = 125,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16142,7 +16150,7 @@ return {
 
 	["burger-sodasyrup"] = {
 		label = "Soda Syrup",
-		weight = 125,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16155,7 +16163,7 @@ return {
 
 	["burger-potato"] = {
 		label = "Bag of Potatoes",
-		weight = 1500,
+		weight = 50,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16189,7 +16197,7 @@ return {
 
 	["tortilla-chips"] = {
 		label = "Tortilla Chips",
-		weight = 150,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16407,7 +16415,7 @@ return {
 
 	["bowl"] = {
 		label = "Bowl",
-		weight = 300,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "",
@@ -16499,7 +16507,7 @@ return {
 
 	["butter"] = {
 		label = "Butter",
-		weight = 400,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16512,7 +16520,7 @@ return {
 
 	["tortillas"] = {
 		label = "Tortillas",
-		weight = 150,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Ingredient",
@@ -16523,7 +16531,7 @@ return {
 
 	["cheddar-cheese"] = {
 		label = "Cheddar Cheese",
-		weight = 125,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16543,7 +16551,7 @@ return {
 
 	["taco-tomato"] = {
 		label = "Tomatoes",
-		weight = 100,
+		weight = 15,
 		decay = true,
 		stack = true,
 		close = true,
@@ -16555,7 +16563,7 @@ return {
 
 	["sugar-cubes"] = {
 		label = "Sugar Cubes",
-		weight = 100,
+		weight = 5,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16580,7 +16588,7 @@ return {
 
 	["lettuce"] = {
 		label = "Lettuce",
-		weight = 150,
+		weight = 15,
 		decay = true,
 		stack = true,
 		close = true,
@@ -16592,7 +16600,7 @@ return {
 
 	["carbonated-water"] = {
 		label = "Carbonated Water",
-		weight = 500,
+		weight = 40,
 		stack = true,
 		close = true,
 		description = "Ingredient",
@@ -16673,7 +16681,7 @@ return {
 
 	["bchocolatemuffin"] = {
 		label = "Chocolate Muffin",
-		weight = 1000,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Chocolate Muffin",
@@ -16706,7 +16714,7 @@ return {
 
 	["bespressocoffeecup"] = {
 		label = "Espresso Coffee Cup",
-		weight = 100,
+		weight = 10,
 		decay = true,
 		stack = true,
 		close = true,
@@ -16718,7 +16726,7 @@ return {
 
 	["bregularcup"] = {
 		label = "Regular Cup",
-		weight = 1000,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Regular Cup",
@@ -16751,7 +16759,7 @@ return {
 
 	["bstrawberry"] = {
 		label = "Strawberry",
-		weight = 100,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16771,7 +16779,7 @@ return {
 
 	["bhighcoffeeglasscup"] = {
 		label = "High Coffee Glass",
-		weight = 300,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Empty High Coffee Glass",
@@ -16790,7 +16798,7 @@ return {
 
 	["bice"] = {
 		label = "Ice",
-		weight = 200,
+		weight = 10,
 		stack = true,
 		degrade = 60 * 72,
 		decay = true,
@@ -16825,7 +16833,7 @@ return {
 
 	["bcaramelsyrup"] = {
 		label = "Caramel Syrup",
-		weight = 1000,
+		weight = 25,
 		degrade = 60 * 72,
 		stack = true,
 		decay = true,
@@ -16838,7 +16846,7 @@ return {
 
 	["strawberrysyrup"] = {
 		label = "Strawberry Syrup",
-		weight = 1000,
+		weight = 25,
 		stack = true,
 		close = true,
 		description = "Strawberry Syrup",
@@ -16846,7 +16854,7 @@ return {
 
 	["bcream"] = {
 		label = "Whipped Cream",
-		weight = 100,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -16988,7 +16996,7 @@ return {
 
 	["bberrymuffin"] = {
 		label = "Berry Muffin",
-		weight = 1000,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Berry Muffin",
@@ -16999,7 +17007,7 @@ return {
 
 	["borange"] = {
 		label = "Orange",
-		weight = 1000,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Orange",
@@ -17010,7 +17018,7 @@ return {
 
 	["bapple"] = {
 		label = "Apple",
-		weight = 1000,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Red Apple",
@@ -17021,7 +17029,7 @@ return {
 
 	["bcloudcafe"] = {
 		label = "Cloud Cafe",
-		weight = 1000,
+		weight = 40,
 		stack = true,
 		close = true,
 		description = "Cloud Cafe",
@@ -17112,7 +17120,7 @@ return {
 
 	["bhoney"] = {
 		label = "Honey",
-		weight = 340,
+		weight = 20,
 		stack = true,
 		close = true,
 		description = "Honey",
@@ -17164,7 +17172,7 @@ return {
 
 	["bhotchocolatepowder"] = {
 		label = "Hot Chocolate Powder",
-		weight = 1000,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Hot Chocolate Powder",
@@ -17175,7 +17183,7 @@ return {
 
 	["bcoffeeglass"] = {
 		label = "Coffee Glass",
-		weight = 300,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Empty Coffee Glass",
@@ -17186,7 +17194,7 @@ return {
 
 	["teabag"] = {
 		label = "Regular Tea Bag",
-		weight = 20,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "It's a tea bag.",
@@ -17227,7 +17235,7 @@ return {
 
 	["bbanana"] = {
 		label = "Banana",
-		weight = 1000,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Banana",
@@ -17238,7 +17246,7 @@ return {
 
 	["bdonut"] = {
 		label = "Donut",
-		weight = 1000,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Tasty Donut",
@@ -17249,7 +17257,7 @@ return {
 
 	["bpepper"] = {
 		label = "DR.Pepper",
-		weight = 1000,
+		weight = 40,
 		stack = true,
 		close = true,
 		description = "Cup Fill With DR.Pepper",
@@ -17260,7 +17268,7 @@ return {
 
 	["bmuffin"] = {
 		label = "Muffin",
-		weight = 1000,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Muffin",
@@ -17271,7 +17279,7 @@ return {
 
 	["bcocacola"] = {
 		label = "CocaCola",
-		weight = 1000,
+		weight = 40,
 		stack = true,
 		close = true,
 		description = "Cup Fill With Cocacola",
@@ -17282,7 +17290,7 @@ return {
 
 	["bsprite"] = {
 		label = "Sprite",
-		weight = 1000,
+		weight = 40,
 		stack = true,
 		close = true,
 		description = "Cup Fill With Sprite",
@@ -18298,7 +18306,7 @@ return {
 		},
 	},
 	["can_cola"] = {
-		label = "Cola Canweight = 1,",
+		label = "Cola Can",
 		weight = 20,
 		decay = true,
 		stack = true,
@@ -18352,7 +18360,7 @@ return {
 		},
 	},
 	["can_junk"] = {
-		label = "Junk Canweight = 1,",
+		label = "Junk Can",
 		weight = 20,
 		decay = true,
 		stack = true,
@@ -18701,7 +18709,7 @@ return {
 
 	["graham_cracker"] = {
 		label = "Graham Cracker",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Ingredient",
@@ -18711,7 +18719,7 @@ return {
 	},
 	["marshmellow"] = {
 		label = "Marshmellow",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Ingredient",
@@ -18981,7 +18989,7 @@ return {
 
 	["cherry"] = {
 		label = "Cherry",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = false,
 		description = "Cherry!",
@@ -19025,7 +19033,7 @@ return {
 
 	["egg"] = {
 		label = "Egg",
-		weight = 50,
+		weight = 5,
 		stack = true,
 		close = false,
 		description = "Fresh eggs!",
@@ -19069,7 +19077,7 @@ return {
 
 	["pineapple"] = {
 		label = "Pineapple",
-		weight = 100,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -19166,7 +19174,7 @@ return {
 
 	["blueberry"] = {
 		label = "Blueberry",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = false,
 		description = "Blueberry!",
@@ -19210,7 +19218,7 @@ return {
 
 	["yeast"] = {
 		label = "Yeast",
-		weight = 100,
+		weight = 5,
 		stack = true,
 		close = false,
 		description = "A packet of yeast!",
@@ -19232,7 +19240,7 @@ return {
 
 	["mushroom"] = {
 		label = "Mushroom",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = false,
 		description = "Mushroom!",
@@ -19298,7 +19306,7 @@ return {
 
 	["tomato"] = {
 		label = "Tomato",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = false,
 		description = "Tomato!",
@@ -19331,7 +19339,7 @@ return {
 
 	["lemon"] = {
 		label = "Lemon",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = false,
 		description = "Lemon!",
@@ -19429,7 +19437,7 @@ return {
 
 	["lime"] = {
 		label = "Lime",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = false,
 		description = "Issa Lime!",
@@ -19496,7 +19504,7 @@ return {
 
 	["strawberry"] = {
 		label = "Strawberry",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = false,
 		description = "Straqwberry!",
@@ -19547,7 +19555,7 @@ return {
 
 	["potato"] = {
 		label = "Potato",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = false,
 		description = "Potato!",
@@ -19730,7 +19738,7 @@ return {
 
 	['cucumber'] = {
 		label = 'Cucumber',
-		weight = 50,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -19946,7 +19954,7 @@ return {
 
 	["cybernuts"] = {
 		label = "Cyber Nuts",
-		weight = 100,
+		weight = 25,
 		stack = true,
 		close = false,
 		description = "Should only be consumed by cyborgs.",
@@ -19973,7 +19981,7 @@ return {
 
 	["cyberoil"] = {
 		label = "Cyber Oil",
-		weight = 100,
+		weight = 20,
 		stack = true,
 		close = false,
 		description = "Should only be consumed by cyborgs.",
@@ -20005,7 +20013,7 @@ return {
 
 	["cyberoil_orange"] = {
 		label = "CyberHeX Oil Drink",
-		weight = 100,
+		weight = 20,
 		stack = true,
 		close = false,
 		description = "A Normal Oil based beverage for the Cyborg types, can also be used as an Ingredient.",
@@ -20481,7 +20489,7 @@ return {
 
 	["bread"] = {
 		label = "Bread",
-		weight = 300,
+		weight = 20,
 		stack = true,
 		close = true,
 		description = "",
@@ -20503,7 +20511,7 @@ return {
 
 	["mozzarella"] = {
 		label = "Mozzarella",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "",
@@ -20660,7 +20668,7 @@ return {
 
 	["battermix"] = {
 		label = "Batter Mix",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "",
@@ -20723,7 +20731,7 @@ return {
 
 	["fishnchipsrawfries"] = {
 		label = "RAW Fries",
-		weight = 200,
+		weight = 20,
 		stack = true,
 		close = true,
 		description = "",
@@ -20757,7 +20765,7 @@ return {
 
 	["fishnchipscheeseslice"] = {
 		label = "Cheese Slice",
-		weight = 200,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Cheese slice",
@@ -20810,7 +20818,7 @@ return {
 
 	["fishnchipschickenpatty"] = {
 		label = "Chicken Burger Patty",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "",
@@ -20821,7 +20829,7 @@ return {
 
 	["fishnchipsrawchickenstrips"] = {
 		label = "RAW Chicken Strips",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "",
@@ -20974,7 +20982,7 @@ return {
 
 	["fishnchips_chocolate"] = {
 		label = "Chocolate Bar",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Why yes, your brain is freezing",
@@ -21015,7 +21023,7 @@ return {
 
 	["frozen_cod_fillet"] = {
 		label = "Frozen Cod",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "",
@@ -21178,7 +21186,7 @@ return {
 
 	["frozen_sausage"] = {
 		label = "Frozen Sausage",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "",
@@ -22024,7 +22032,7 @@ return {
 	},
 	["thermalpaste"] = {
 		label = "Thermal Paste",
-		weight = 20,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Essential for keeping your CPU cool. Don't forget to apply it!"
@@ -22125,7 +22133,7 @@ return {
 
 	["softscoopmix"] = {
 		label = "Soft Scoop Mix",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Soft Scoop Ice Cream Mix",
@@ -22216,7 +22224,7 @@ return {
 
 	["bubblegum"] = {
 		label = "Bubblegum",
-		weight = 500,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Bubblegum",
@@ -22284,7 +22292,7 @@ return {
 
 	["butterscotch"] = {
 		label = "Butter Scotch",
-		weight = 500,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Butter Scotch",
@@ -22359,7 +22367,7 @@ return {
 
 	["toffee"] = {
 		label = "Toffee",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Toffee",
@@ -22392,7 +22400,7 @@ return {
 
 	["icecreamcone"] = {
 		label = "Ice Cream Cone",
-		weight = 200,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Ice Cream Cone",
@@ -22433,7 +22441,7 @@ return {
 
 	["vanilla"] = {
 		label = "Vanilla",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Vanilla",
@@ -22504,7 +22512,7 @@ return {
 
 	["softdrinkscup"] = {
 		label = "Soft Drinks Cup",
-		weight = 200,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Soft Drinks Cup",
@@ -22515,7 +22523,7 @@ return {
 
 	["pistachio"] = {
 		label = "Pistachio",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Pistachio",
@@ -22537,7 +22545,7 @@ return {
 
 	["saltedcaramel"] = {
 		label = "Salted Caramel",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Salted Caramel",
@@ -22548,7 +22556,7 @@ return {
 
 	["smoothiemix"] = {
 		label = "Smoothie Mix",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Smoothie Mix",
@@ -22610,7 +22618,7 @@ return {
 
 	["smoothiecup"] = {
 		label = "Smoothie Cup",
-		weight = 200,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Smoothie Cup",
@@ -22621,7 +22629,7 @@ return {
 
 	["cookiedough"] = {
 		label = "Cookie Dough",
-		weight = 200,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Cookie Dough",
@@ -22671,7 +22679,7 @@ return {
 
 	["mint"] = {
 		label = "Mint",
-		weight = 200,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Mint",
@@ -23243,7 +23251,7 @@ return {
 
 	["bloodbag"] = {
 		label = "Blood Bag",
-		weight = 60,
+		weight = 25,
 		stack = true,
 		close = true,
 		description = "Someone could maybe use this?",
@@ -23519,7 +23527,7 @@ return {
 
 	['rice'] = {
 		label = 'Rice',
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = 'Rice for cooking.',
@@ -23527,7 +23535,7 @@ return {
 
 	['riceflour'] = {
 		label = 'Rice Flour',
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = 'Rice flour for mochi.',
@@ -23535,7 +23543,7 @@ return {
 
 	['piecrust'] = {
 		label = 'Pie Crust',
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = 'Pre-made pie crust.',
@@ -23543,21 +23551,21 @@ return {
 
 	['blue_curacao'] = {
 		label = 'Blue Curacao',
-		weight = 200,
+		weight = 25,
 		stack = true,
 		close = true,
 		description = 'Blue liqueur for cocktails.',
 	},
 	['chili_flakes'] = {
 		label = 'Chili Flakes',
-		weight = 50,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = 'Dried chili flakes.',
 	},
 	['frozen_pork'] = {
 		label = 'Pork',
-		weight = 150,
+		weight = 20,
 		degrade = 60 * 72,
 		stack = true,
 		close = true,
@@ -23565,7 +23573,7 @@ return {
 	},
 	['soysauce'] = {
 		label = 'Soy Sauce',
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = 'Soy sauce for cooking.',
@@ -23573,7 +23581,7 @@ return {
 
 	['worcestershiresauce'] = {
 		label = 'Worcestershire Sauce',
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -23583,7 +23591,7 @@ return {
 
 	['hoisinsauce'] = {
 		label = 'Hoisin Sauce',
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -23593,7 +23601,7 @@ return {
 
 	['grenadine'] = {
 		label = 'Grenadine',
-		weight = 200,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -23603,7 +23611,7 @@ return {
 
 	['limeliqueur'] = {
 		label = 'Lime Liqueur',
-		weight = 200,
+		weight = 25,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -23850,7 +23858,7 @@ return {
 
 	['tofu'] = {
 		label = 'Tofu',
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = 'Tofu',
@@ -23858,7 +23866,7 @@ return {
 
 	['kiwi'] = {
 		label = 'Kiwi',
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = 'Kiwi',
@@ -23866,7 +23874,7 @@ return {
 
 	['cinnamon'] = {
 		label = 'Cinnamon',
-		weight = 100,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = 'Cinnamon',
@@ -24340,7 +24348,7 @@ return {
 
 	['domsdelight'] = {
 		label = 'Dom\'s Delight',
-		weight = 1000,
+		weight = 30,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -25033,7 +25041,7 @@ return {
 
 	["snr_bacon"] = {
 		label = "Bacon",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Bacon",
@@ -25044,7 +25052,7 @@ return {
 
 	["snr_mayo"] = {
 		label = "Mayonnaise",
-		weight = 100,
+		weight = 10,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -25288,7 +25296,7 @@ return {
 
 	["snr_avocado"] = {
 		label = "Avocado",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Avocado",
@@ -25431,7 +25439,7 @@ return {
 
 	["snr_onions"] = {
 		label = "Onions",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Onions",
@@ -25695,7 +25703,7 @@ return {
 
 	["snr_milk"] = {
 		label = "Milk",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Milk",
@@ -26236,7 +26244,7 @@ return {
 	["greentea"] = {
 		label = "Green Tea",
 		degrade = 60 * 72,
-		weight = 200,
+		weight = 20,
 		stack = true,
 		close = true,
 		description = "",
@@ -26255,7 +26263,7 @@ return {
 
 	["greentealeaves"] = {
 		label = "Green Tea Leaves",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Green Tea Leaves",
@@ -26263,7 +26271,7 @@ return {
 
 	["blacktealeaves"] = {
 		label = "Black Tea Leaves",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Black Tea Leaves",
@@ -26271,7 +26279,7 @@ return {
 
 	["strawberryoilshake"] = {
 		label = "Strawberry Oil Shake",
-		weight = 1000,
+		weight = 40,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -26312,7 +26320,7 @@ return {
 
 	["croissant"] = {
 		label = "Croissant",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Croissant",
@@ -26320,7 +26328,7 @@ return {
 
 	["creamcheese"] = {
 		label = "Cream Cheese",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Cream Cheese",
@@ -26328,7 +26336,7 @@ return {
 
 	["frozen_fillet_salmon"] = {
 		label = "Frozen Fillet Salmon",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Frozen Fillet Salmon",
@@ -26356,7 +26364,7 @@ return {
 
 	["bagel"] = {
 		label = "Bagel",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Bagel",
@@ -26364,7 +26372,7 @@ return {
 
 	["capers"] = {
 		label = "Capers",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Capers",
@@ -26392,7 +26400,7 @@ return {
 
 	["hollandaisesauce"] = {
 		label = "Hollandaise Sauce",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Hollandaise Sauce",
@@ -26400,7 +26408,7 @@ return {
 
 	["englishmuffin"] = {
 		label = "English Muffin",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "English Muffin",
@@ -26497,7 +26505,7 @@ return {
 
 	["camelliatealeaves"] = {
 		label = "Camellia Plant",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Camellia Plant",
@@ -26505,7 +26513,7 @@ return {
 
 	["lavenderpowder"] = {
 		label = "Lavender Powder",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Lavender Powder",
@@ -26513,7 +26521,7 @@ return {
 
 	["matchapowder"] = {
 		label = "Matcha Powder",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Matcha Powder",
@@ -26521,7 +26529,7 @@ return {
 
 	["browniemix"] = {
 		label = "Brownie Mix",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Brownie Mix",
@@ -26532,7 +26540,7 @@ return {
 
 	["swisscheese"] = {
 		label = "Swiss Cheese",
-		weight = 125,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -26635,7 +26643,7 @@ return {
 
 	["greencyberoil"] = {
 		label = "Green Oil",
-		weight = 200,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -26844,7 +26852,7 @@ return {
 
 	["carrotcake"] = {
 		label = "Carrot Cupcakes",
-		weight = 1000,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -26887,7 +26895,7 @@ return {
 
 	["oil"] = {
 		label = "Oil",
-		weight = 100,
+		weight = 20,
 		stack = true,
 		close = true,
 		description = "Cooking oil",
@@ -26895,7 +26903,7 @@ return {
 
 	["salt"] = {
 		label = "Salt",
-		weight = 50,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Salt",
@@ -26903,7 +26911,7 @@ return {
 
 	["pecans"] = {
 		label = "Pecans",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Pecans",
@@ -26911,7 +26919,7 @@ return {
 
 	["raisins"] = {
 		label = "Raisins",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		description = "Raisins",
@@ -26919,7 +26927,7 @@ return {
 
 	["ginger"] = {
 		label = "Ginger",
-		weight = 100,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Ginger",
@@ -26959,7 +26967,7 @@ return {
 
 	["chaispice"] = {
 		label = "Chai Spice",
-		weight = 100,
+		weight = 5,
 		stack = true,
 		close = true,
 		description = "Chai Spice",
@@ -27995,7 +28003,7 @@ return {
 	},
 	["diced_chicken"] = {
 		label = "Diced Chicken",
-		weight = 200,
+		weight = 20,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -28004,7 +28012,7 @@ return {
 	},
 	["sliced_onions"] = {
 		label = "Sliced Onions",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Onions sliced for cooking.",
@@ -28012,7 +28020,7 @@ return {
 	},
 	["sliced_tomatoes"] = {
 		label = "Sliced Tomatoes",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Tomatoes sliced for cooking.",
@@ -28020,7 +28028,7 @@ return {
 	},
 	["shredded_lettuce"] = {
 		label = "Shredded Lettuce",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		description = "Lettuce shredded for cooking.",
@@ -28029,104 +28037,104 @@ return {
 
 	["white_sauce"] = {
 		label = "White Sauce",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 	},
 	["cheese_sauce"] = {
 		label = "Cheese Sauce",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "cheese_sauce.png" },
 	},
 	["pickled_onions"] = {
 		label = "Pickled Onions",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "picked_onions.png" },
 	},
 	["fry_dust"] = {
 		label = "Fry Dust",
-		weight = 50,
+		weight = 5,
 		stack = true,
 		close = true,
 		client = { image = "fry_dust.png" },
 	},
 	["chicken_leg"] = {
 		label = "Chicken Leg",
-		weight = 150,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "chicken_leg.png" },
 	},
 	["gravy_mix"] = {
 		label = "Gravy Mix",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "gravy_mix.png" },
 	},
 	["mashed_potatoes"] = {
 		label = "Mashed Potatoes",
-		weight = 150,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "mashed_potatoes.png" },
 	},
 	["hash_browns"] = {
 		label = "Hash Browns",
-		weight = 150,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "hash_browns.png" },
 	},
 	["chocolate_syrup"] = {
 		label = "Chocolate Syrup",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "chocolate_syrup.png" },
 	},
 	["apple_pie_filling"] = {
 		label = "Apple Pie Filling",
-		weight = 150,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "apple_pie_filling.png" },
 	},
 	["citrus_glaze"] = {
 		label = "Citrus Glaze",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "citrus_glaze.png" },
 	},
 	["citrus_syrup"] = {
 		label = "Citrus Syrup",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "citrus_syrup.png" },
 	},
 	["vanilla_syrup"] = {
 		label = "Vanilla Syrup",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "vanilla_syrup.png" },
 	},
 	["mint_syrup"] = {
 		label = "Mint Syrup",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "mint_syrup.png" },
 	},
 	["pumpkin_syrup"] = {
 		label = "Pumpkin Syrup",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "pumpkin_syrup.png" },
@@ -28546,7 +28554,7 @@ return {
 	},
 	["goldleaf"] = {
 		label = "Gold Leaf",
-		weight = 10,
+		weight = 2,
 		stack = true,
 		close = true,
 		client = { image = "goldleaf.png" },
@@ -28572,7 +28580,7 @@ return {
 	},
 	["guava"] = {
 		label = "Guava",
-		weight = 100,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -28611,7 +28619,7 @@ return {
 	},
 	["habanerodust"] = {
 		label = "Habanero Dust",
-		weight = 50,
+		weight = 5,
 		stack = true,
 		close = true,
 		client = { image = "habanerodust.png" },
@@ -28637,7 +28645,7 @@ return {
 	},
 	["kidneybeans"] = {
 		label = "Kidney Beans",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "kidneybeans.png" },
@@ -28663,7 +28671,7 @@ return {
 	},
 	["mexicanchocolate"] = {
 		label = "Mexican Chocolate",
-		weight = 200,
+		weight = 15,
 		degrade = 60 * 72,
 		decay = true,
 		stack = true,
@@ -28672,7 +28680,7 @@ return {
 	},
 	["minced_garlic"] = {
 		label = "Minced Garlic",
-		weight = 50,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "minced_garlic.png" },
@@ -28783,7 +28791,7 @@ return {
 	},
 	["sarsaparillasyrup"] = {
 		label = "Sarsaparilla Syrup",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "sarsaparillasyrup.png" },
@@ -28809,14 +28817,14 @@ return {
 	},
 	["spicy_mayo"] = {
 		label = "Spicy Mayo",
-		weight = 80,
+		weight = 10,
 		stack = true,
 		close = true,
 		client = { image = "spicy_mayo.png" },
 	},
 	["tempurabatter"] = {
 		label = "Tempura Batter",
-		weight = 100,
+		weight = 10,
 		stack = true,
 		close = true,
 		client = { image = "tempurabatter.png" },
@@ -28880,7 +28888,7 @@ return {
 	},
 	["tomatosauce"] = {
 		label = "Tomato Sauce",
-		weight = 100,
+		weight = 15,
 		stack = true,
 		close = true,
 		client = { image = "tomatosauce.png" },
@@ -29310,6 +29318,227 @@ return {
 			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
 			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
 			usetime = 5000,
+		},
+	},
+
+	--- BURGERSHOT MENU
+
+	["byteburger"] = {
+		label = "ByteBurger",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Burger bun, raw patty, lettuce, tomato, onion, ketchup, and mustard.",
+		client = {
+			image = "byteburger.png",
+			status = { hunger = 55 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
+			usetime = 7500,
+		},
+	},
+
+	["nightcitymelt"] = {
+		label = "Night City Melt",
+		weight = 350,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Burger bun, raw patty, cheese, tomato, onion, ketchup, and mustard.",
+		client = {
+			image = "nightcitymelt.png",
+			status = { hunger = 55 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
+			usetime = 7500,
+		},
+	},
+
+	["neongrease"] = {
+		label = "Neon Grease",
+		weight = 380,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Burger bun, raw patty, bacon, cheese, lettuce, tomato, onion, ketchup, and mustard.",
+		client = {
+			image = "neongrease.png",
+			status = { hunger = 60 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
+			usetime = 7500,
+		},
+	},
+
+	["organicoverride"] = {
+		label = "Organic Override",
+		weight = 320,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Tofu, lettuce, tomato, onion, ketchup, and mustard.",
+		client = {
+			image = "organicoverride.png",
+			status = { hunger = 50 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
+			usetime = 7500,
+		},
+	},
+
+	["databytes"] = {
+		label = "Data Bytes",
+		weight = 280,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Chicken, egg, flour, and oil.",
+		client = {
+			image = "databytes.png",
+			status = { hunger = 45 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = { model = 'prop_food_cb_nugets', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
+			usetime = 6000,
+		},
+	},
+
+	["fryware"] = {
+		label = "Fry-Ware",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Potato, salt, and oil.",
+		client = {
+			image = "fryware.png",
+			status = { hunger = 35 },
+			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
+			prop = { model = 'prop_food_chips', pos = vec3(-0.01, 0.0, -0.02), rot = vec3(0.0, 0.0, -45.0) },
+			usetime = 5000,
+		},
+	},
+
+	["ringware"] = {
+		label = "Ring-Ware",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Onions, egg, flour, and oil.",
+		client = {
+			image = "ringware.png",
+			status = { hunger = 35 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			prop = { model = 'prop_food_bs_chips', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
+			usetime = 5000,
+		},
+	},
+
+	["orangejuice"] = {
+		label = "Orange Juice",
+		weight = 220,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Orange and water.",
+		client = {
+			image = "orangejuice.png",
+			status = { thirst = 40 },
+			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
+			prop = { model = 'apa_prop_cs_plastic_cup_01', pos = vec3(0.0, 0.0, 0.0), rot = vec3(0.0, 0.0, 130.0) },
+			usetime = 2500,
+			cancel = true,
+		},
+	},
+
+	["darkwebdelights"] = {
+		label = "Dark Web Delights",
+		weight = 180,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Chocolate chip cookies baked from cookie dough.",
+		client = {
+			image = "darkwebdelights.png",
+			status = { hunger = 30 },
+			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
+			usetime = 4000,
+		},
+	},
+
+	["boltsburger"] = {
+		label = "Bolts Burger",
+		weight = 360,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "PCB, epoxy putty, ribbon cable, and southbridge. Reinforces armor plating.",
+		client = {
+			image = "boltsburger.png",
+		},
+	},
+
+	["washerfries"] = {
+		label = "Washer Fries",
+		weight = 250,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Cyber nuts fried for cyborgs.",
+		client = {
+			image = "washerfries.png",
+			status = { hunger = 40 },
+			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
+			prop = { model = 'prop_food_chips', pos = vec3(-0.01, 0.0, -0.02), rot = vec3(0.0, 0.0, -45.0) },
+			usetime = 5000,
+		},
+	},
+
+	["syntheticoil"] = {
+		label = "Synthetic Oil",
+		weight = 200,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Cyber oil served for cyborgs.",
+		client = {
+			image = "syntheticoil.png",
+			status = { thirst = 45 },
+			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
+			prop = { model = `prop_oiltub_04`, pos = vec3(0.03, 0.03, 0.02), rot = vec3(0.0, 0.0, -1.5) },
+			usetime = 2500,
+			cancel = true,
+		},
+	},
+
+	["mineraloil"] = {
+		label = "Mineral Oil",
+		weight = 220,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = "Oil, tomato, and onion.",
+		client = {
+			image = "mineraloil.png",
+			status = { thirst = 45 },
+			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
+			prop = { model = `prop_oiltub_04`, pos = vec3(0.03, 0.03, 0.02), rot = vec3(0.0, 0.0, -1.5) },
+			usetime = 2500,
+			cancel = true,
 		},
 	},
 }

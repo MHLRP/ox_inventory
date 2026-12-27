@@ -68,7 +68,7 @@ setContainerProperties('rextakeoutbag', {
 setContainerProperties('bstakeoutbag', {
 	slots = 8,
 	maxWeight = 8500,
-	whitelist = { 'burger-bleeder', 'burger-moneyshot', 'burger-torpedo', 'burger-heartstopper', 'burger-meatfree', 'burger-bullet', 'burger-fries', 'burger-softdrink', 'burger-mshake' }	
+	whitelist = { 'byteburger', 'nightcitymelt', 'neongrease', 'organicoverride', 'databytes', 'fryware', 'ringware', 'water', 'ecola', 'orangejuice', 'coffee', 'milk', 'darkwebdelights', 'boltsburger', 'washerfries', 'syntheticoil', 'mineraloil' }	
 })
 
 local greenleafTakeout = {
