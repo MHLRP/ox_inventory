@@ -3441,6 +3441,4 @@ return {
 			{ name = 'beekeeper_suit',   price = 2500 },
 		},
 	},
-
-	-- Future Shop hoverboards moved to moonlit-boarding Jam Shop (3D preview).
 }
