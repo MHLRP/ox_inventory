@@ -3349,14 +3349,6 @@ return {
 		stack = true,
 		close = true,
 		description = "Pump 4 Caffeine",
-		client = {
-			image = "coffee.png",
-			status = { thirst = 35 },
-			anim = { dict = 'amb@world_human_drinking@coffee@male@idle_a', clip = 'idle_c' },
-			prop = { model = 'p_amb_coffeecup_01', pos = vec3(0.0, 0.0, 0.0), rot = vec3(0.0, 0.0, 0.0) },
-			usetime = 2500,
-			cancel = true,
-		},
 
 		buttons = {
 			{
