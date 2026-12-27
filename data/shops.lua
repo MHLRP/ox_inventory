@@ -2274,22 +2274,6 @@ return {
 		},
 	},
 
-	burgershot = {
-		name = 'Burgershot',
-		groups = {
-			['burgershot'] = 0
-		},
-		inventory = {
-			{ name = 'burger-bun',           price = 0 },
-			{ name = 'burger-raw',           price = 0 },
-			{ name = 'taco-tomato',          price = 0 },
-			{ name = 'lettuce',              price = 0 },
-			{ name = 'potato',               price = 0 },
-			{ name = 'burger-mshakeformula', price = 0 },
-			{ name = 'burger-sodasyrup',     price = 0 },
-		},
-	},
-
 	ingredients = {
 		name = 'Ingredients',
 		inventory = {
