@@ -4543,16 +4543,6 @@ return {
 		stack = true,
 		close = true,
 		description = "Patty, bun, cheddar, and lettuce.",
-		client = {
-			status = { hunger = 55, stress = -5 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = {
-				model = 'prop_cs_burger_01',
-				pos = vec3(0.05, -0.02, -0.03),
-				rot = vec3(0.0, 0.0, 0.0),
-			},
-			usetime = 7500,
-		},
 	},
 
 	["cheesyburgers"] = {
@@ -4563,16 +4553,6 @@ return {
 		stack = true,
 		close = true,
 		description = "Sliders with cheddar and hollandaise.",
-		client = {
-			status = { hunger = 50, stress = -5 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = {
-				model = 'prop_cs_burger_01',
-				pos = vec3(0.05, -0.02, -0.03),
-				rot = vec3(0.0, 0.0, 0.0),
-			},
-			usetime = 7500,
-		},
 	},
 
 	["loadedjalapenonachos"] = {
@@ -4583,17 +4563,6 @@ return {
 		stack = true,
 		close = true,
 		description = "Potato chips with cheese sauce, jalapeños, and white sauce.",
-		client = {
-			status = { hunger = 40, stress = -5 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = {
-				model = 'prop_food_bs_chips',
-				bone = 18905,
-				pos = vec3(0.09, -0.06, 0.05),
-				rot = vec3(300.0, 150.0, 0.0),
-			},
-			usetime = 7500,
-		},
 	},
 
 	["vibrantstreettacos"] = {
@@ -4604,16 +4573,6 @@ return {
 		stack = true,
 		close = true,
 		description = "Chicken strips, tortillas, white sauce, and pickled onions.",
-		client = {
-			status = { hunger = 50, stress = -5 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = {
-				model = 'prop_taco_01',
-				pos = vec3(0.05, -0.02, -0.03),
-				rot = vec3(150.0, 340.0, 170.0),
-			},
-			usetime = 7500,
-		},
 	},
 
 	["boltburger"] = {
@@ -4624,16 +4583,6 @@ return {
 		stack = true,
 		close = true,
 		description = "Patty, bun, cheddar, and cyber nuts.",
-		client = {
-			status = { hunger = 55, stress = -5 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = {
-				model = 'prop_cs_burger_01',
-				pos = vec3(0.05, -0.02, -0.03),
-				rot = vec3(0.0, 0.0, 0.0),
-			},
-			usetime = 7500,
-		},
 	},
 
 	["cheesybaconjalapenofries"] = {
@@ -4644,17 +4593,6 @@ return {
 		stack = true,
 		close = true,
 		description = "Potato, cheese sauce, onion, and ribbon cable.",
-		client = {
-			status = { hunger = 40, stress = -5 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = {
-				model = 'prop_food_bs_chips',
-				bone = 18905,
-				pos = vec3(0.09, -0.06, 0.05),
-				rot = vec3(300.0, 150.0, 0.0),
-			},
-			usetime = 7500,
-		},
 	},
 
 	["cybercoregel"] = {
@@ -9193,6 +9131,7 @@ return {
 		label = 'Panties',
 		weight = 10,
 		consume = 0,
+		description = 'A slightly used pair of panties.',
 		client = {
 			status = { thirst = -100000, stress = -25000 },
 			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
@@ -29458,10 +29397,6 @@ return {
 		description = "Burger bun, raw patty, bacon, cheese, lettuce, tomato, onion, ketchup, and mustard.",
 		client = {
 			image = "neongrease.png",
-			status = { hunger = 60 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
-			usetime = 7500,
 		},
 	},
 
@@ -29475,10 +29410,6 @@ return {
 		description = "Tofu, lettuce, tomato, onion, ketchup, and mustard.",
 		client = {
 			image = "organicoverride.png",
-			status = { hunger = 50 },
-			anim = { dict = 'mp_player_inteat@burger', clip = 'mp_player_int_eat_burger_fp' },
-			prop = { model = 'prop_cs_burger_01', pos = vec3(0.05, -0.02, -0.03), rot = vec3(0.0, 0.0, 0.0) },
-			usetime = 7500,
 		},
 	},
 
@@ -29543,11 +29474,6 @@ return {
 		description = "Orange and water.",
 		client = {
 			image = "orangejuice.png",
-			status = { thirst = 40 },
-			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
-			prop = { model = 'apa_prop_cs_plastic_cup_01', pos = vec3(0.0, 0.0, 0.0), rot = vec3(0.0, 0.0, 130.0) },
-			usetime = 2500,
-			cancel = true,
 		},
 	},
 
@@ -29625,11 +29551,6 @@ return {
 		description = "Oil, tomato, and onion.",
 		client = {
 			image = "mineraloil.png",
-			status = { thirst = 45 },
-			anim = { dict = 'mp_player_intdrink', clip = 'loop_bottle' },
-			prop = { model = `prop_oiltub_04`, pos = vec3(0.03, 0.03, 0.02), rot = vec3(0.0, 0.0, -1.5) },
-			usetime = 2500,
-			cancel = true,
 		},
 	},
 }
