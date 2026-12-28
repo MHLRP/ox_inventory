@@ -1904,6 +1904,8 @@ return {
 			{ name = '2080gpu',     price = 45000,  count = 4,  currency = 'money' },
 			{ name = '3060gpu',     price = 75000,  count = 3,  currency = 'money' },
 			{ name = '4090gpu',     price = 100000, count = 2,  currency = 'money' },
+			{ name = 'gamestation_box',        price = 2000, count = 15, currency = 'money' },
+			{ name = 'gamestation_controller', price = 200,  count = 30, currency = 'money' },
 			{ name = 'pcb',         price = 20,     count = 75, currency = 'money' },
 			{ name = 'epoxyputty',  price = 15,     count = 75, currency = 'money' },
 			{ name = 'ribboncable', price = 15,     count = 75, currency = 'money' },

@@ -20273,6 +20273,39 @@ return {
 		description = "A folding chess table with two chairs."
 	},
 
+	["gamestation"] = {
+		label = 'GameStation',
+		weight = 3000,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "A home game console. Place it near a TV and hook it up.",
+		server = {
+			export = 'moonlit-gamestation.useItem',
+		}
+	},
+	["gamestation_controller"] = {
+		label = 'GameStation Controller',
+		weight = 250,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "Use it near a GameStation to play.",
+		server = {
+			export = 'moonlit-gamestation.useItem',
+		}
+	},
+	["gamestation_box"] = {
+		label = 'GameStation Box',
+		weight = 3600,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "A brand new GameStation with two controllers.",
+		server = {
+			export = 'moonlit-gamestation.useItem',
+		}
+	},
 	["checkerstable"] = {
 		label = 'Checkers Table',
 		weight = 500,
