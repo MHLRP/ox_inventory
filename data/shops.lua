@@ -3347,16 +3347,6 @@ return {
 		}
 	},
 
-	LibraryBooks3 = {
-		name = 'Library',
-		inventory = {
-			{ name = 'pacific_blueprints', price = 10, count = 75, currency = 'money' },
-		},
-		targets = {
-			{ loc = vec3(-699.9451, -794.0541, 24.0191), length = 0.6, width = 0.5, heading = 178.6375, minZ = 23.0, maxZ = 25.2, distance = 2 },
-		}
-	},
-
 	FoodTruck = {
 		name = 'Food Truck',
 		inventory = {
@@ -3391,6 +3381,7 @@ return {
 				scenario = 'PROP_HUMAN_SEAT_CHAIR',
 				loc = vec3(448.4933, -803.9669, 26.4082),
 				heading = 359.9988,
+				distance = 2.5,
 			}
 		}
 	},
