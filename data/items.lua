@@ -21976,8 +21976,74 @@ return {
 		close = true,
 		consume = 0,
 		client = {
-			export = 'moonlit-hookah.useHookah',
+			export = 'moonlit-hookah.useShisha',
 		},
+	},
+	['shisha_0'] = {
+		label = 'Shisha (Blue)',
+		weight = 150,
+		stack = false,
+		close = true,
+		consume = 0,
+		client = {
+			export = 'moonlit-hookah.useShisha',
+		},
+	},
+	['shisha_1'] = {
+		label = 'Shisha (Red)',
+		weight = 150,
+		stack = false,
+		close = true,
+		consume = 0,
+		client = {
+			export = 'moonlit-hookah.useShisha',
+		},
+	},
+	['shisha_2'] = {
+		label = 'Shisha (Pink)',
+		weight = 150,
+		stack = false,
+		close = true,
+		consume = 0,
+		client = {
+			export = 'moonlit-hookah.useShisha',
+		},
+	},
+	['shisha_3'] = {
+		label = 'Shisha (Green)',
+		weight = 150,
+		stack = false,
+		close = true,
+		consume = 0,
+		client = {
+			export = 'moonlit-hookah.useShisha',
+		},
+	},
+	['shisha_4'] = {
+		label = 'Shisha (Yellow)',
+		weight = 150,
+		stack = false,
+		close = true,
+		consume = 0,
+		client = {
+			export = 'moonlit-hookah.useShisha',
+		},
+	},
+	['shisha_5'] = {
+		label = 'Shisha (Gray)',
+		weight = 150,
+		stack = false,
+		close = true,
+		consume = 0,
+		client = {
+			export = 'moonlit-hookah.useShisha',
+		},
+	},
+	['shisha_charcoal_box'] = {
+		label = 'Shisha Charcoal Box',
+		weight = 50,
+		stack = true,
+		close = true,
 	},
 
 	['bubblewand'] = {
