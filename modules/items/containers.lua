@@ -176,4 +176,9 @@ setContainerProperties('paramedicbag', {
 	maxWeight = 50000,
 })
 
+setContainerProperties('foodbox', {
+	slots = 12,
+	maxWeight = 15000,
+})
+
 return containers

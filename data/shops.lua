@@ -342,6 +342,7 @@ return {
 			{ name = 'vodka',                  price = 12, count = 50,  currency = 'money' },
 			{ name = 'blue_curacao',           price = 12, count = 50,  currency = 'money' },
 			{ name = 'beer',                   price = 7,  count = 75,  currency = 'money' },
+			{ name = 'foodbox',                price = 100, count = 50, currency = 'money' },
 		},
 		targets = {
 			{
@@ -373,6 +374,7 @@ return {
 			{ name = 'beer',            price = 7,   count = 75 },
 			{ name = 'whiskey',         price = 10,  count = 50 },
 			{ name = 'vodka',           price = 12,  count = 50 },
+			{ name = 'foodbox',         price = 100, count = 50 },
 		},
 		locations = {
 			vec3(28.0460, -1340.9525, 29.5076),
@@ -524,6 +526,7 @@ return {
 			{ name = 'whiskey',         price = 10,  count = 50 },
 			{ name = 'vodka',           price = 12,  count = 50 },
 			{ name = 'fx_scratchcard',  price = 60,  count = 30 },
+			{ name = 'foodbox',         price = 100, count = 50 },
 		},
 		locations = {
 			vec3(-47.02, -1758.23, 28.42),
@@ -3123,6 +3126,7 @@ return {
 			{ name = 'epoxyputty',             price = 15, count = 75,        currency = 'money' },
 			{ name = 'ribboncable',            price = 15, count = 75,        currency = 'money' },
 			{ name = 'southbridge',            price = 25, count = 75,        currency = 'money' },
+			{ name = 'foodbox',                price = 100, count = 50,       currency = 'money' },
 		},
 		targets = {
 			{

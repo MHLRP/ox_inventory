@@ -5745,6 +5745,15 @@ return {
 		}
 	},
 
+	["foodbox"] = {
+		label = "Insulated Food Box",
+		weight = 400,
+		stack = false,
+		close = false,
+		consume = 0,
+		description = "An insulated box that keeps food and ingredients fresh while they stay inside.",
+	},
+
 	["weldertool"] = {
 		label = "Welder Torch",
 		weight = 85,
