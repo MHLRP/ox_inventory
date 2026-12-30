@@ -1648,8 +1648,8 @@ return {
 			{
 				ped = `a_f_m_ktown_02`,
 				scenario = 'WORLD_HUMAN_STAND_MOBILE',
-				loc = vec3(191.7375, -1005.8589, 28.3474),
-				heading = 336.3348,
+				loc = vec3(203.4559, -1002.2440, 29.4980),
+				heading = 338.5991,
 			}
 		}
 	},
