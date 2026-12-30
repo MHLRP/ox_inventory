@@ -20232,13 +20232,24 @@ return {
 			export = 'moonlit-gamestation.useItem',
 		}
 	},
-	["gamestation_controller"] = {
-		label = 'GameStation Controller',
+	["gamestation_controller_pinkglitter"] = {
+		label = 'GameStation Controller (Pink Glitter)',
 		weight = 250,
 		stack = true,
 		close = true,
 		consume = 0,
-		description = "Use it near a GameStation to play.",
+		description = "A pink glitter GameStation controller. Use it near a GameStation to play.",
+		server = {
+			export = 'moonlit-gamestation.useItem',
+		}
+	},
+	["gamestation_controller_purple"] = {
+		label = 'GameStation Controller (Purple)',
+		weight = 250,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "A purple GameStation controller. Use it near a GameStation to play.",
 		server = {
 			export = 'moonlit-gamestation.useItem',
 		}
