@@ -14250,7 +14250,7 @@ return {
 		close = true,
 		consume = 0,
 		server = {
-			export = 'kq_towing2.UseTowRope',
+			export = 'moonlit-towing.UseTowRope',
 		},
 	},
 
@@ -14261,7 +14261,7 @@ return {
 		close = true,
 		consume = 0,
 		server = {
-			export = 'kq_towing2.UseWinch',
+			export = 'moonlit-towing.UseWinch',
 		},
 	},
 
