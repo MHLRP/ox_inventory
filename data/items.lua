@@ -483,28 +483,6 @@ return {
 		},
 	},
 
-	['live_pig'] = {
-		label = 'Live Pig',
-		weight = 8000,
-		stack = false,
-		close = true,
-		description = 'A live pig brought in for slaughter.',
-		client = {
-			image = 'live_pig.png',
-		},
-	},
-
-	['live_cow'] = {
-		label = 'Live Cow',
-		weight = 15000,
-		stack = false,
-		close = true,
-		description = 'A live cow brought in for slaughter.',
-		client = {
-			image = 'live_cow.png',
-		},
-	},
-
 	['processed_meat'] = {
 		label = 'Processed Meat',
 		weight = 20,
