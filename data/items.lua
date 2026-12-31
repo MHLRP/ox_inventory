@@ -459,6 +459,65 @@ return {
 
 	--- BUTCHER ITEMS
 
+	['chicken_carcass'] = {
+		label = 'Chicken Carcass',
+		weight = 800,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = 'A whole dressed chicken, ready to be cut.',
+		client = {
+			image = 'chicken_carcass.png',
+		},
+	},
+
+	['meat_crate'] = {
+		label = 'Meat Crate',
+		weight = 2500,
+		stack = true,
+		close = true,
+		description = 'Packed slaughterhouse goods ready for delivery.',
+		client = {
+			image = 'meat_crate.png',
+		},
+	},
+
+	['live_pig'] = {
+		label = 'Live Pig',
+		weight = 8000,
+		stack = false,
+		close = true,
+		description = 'A live pig brought in for slaughter.',
+		client = {
+			image = 'live_pig.png',
+		},
+	},
+
+	['live_cow'] = {
+		label = 'Live Cow',
+		weight = 15000,
+		stack = false,
+		close = true,
+		description = 'A live cow brought in for slaughter.',
+		client = {
+			image = 'live_cow.png',
+		},
+	},
+
+	['processed_meat'] = {
+		label = 'Processed Meat',
+		weight = 20,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = 'Beef cuts after the conveyor line.',
+		client = {
+			image = 'processed_meat.png',
+		},
+	},
+
 	--- FOOD ITEMS
 
 	["popcorn"] = {
