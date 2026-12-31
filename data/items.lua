@@ -496,6 +496,19 @@ return {
 		},
 	},
 
+	['pork'] = {
+		label = 'Pork',
+		weight = 20,
+		degrade = 60 * 72,
+		decay = true,
+		stack = true,
+		close = true,
+		description = 'Fresh pork cuts from the slaughterhouse.',
+		client = {
+			image = 'pork.png',
+		},
+	},
+
 	--- FOOD ITEMS
 
 	["popcorn"] = {
