@@ -29656,13 +29656,73 @@ return {
 		},
 	},
 
+	["mp_boosterpack_cowgirl"] = {
+		label = "Moon Packs Booster (Cowgirl Foil)",
+		weight = 20,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "A sealed Moon Packs Series 1 booster in the Cowgirl foil. Swipe the seal to rip.",
+		client = {
+			image = "mp_boosterpack_cowgirl.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_boosterbox_cowgirl"] = {
+		label = "Moon Packs Booster Box (Cowgirl Foil)",
+		weight = 120,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "Contains 6 Moon Packs Series 1 boosters in the Cowgirl foil.",
+		client = {
+			image = "mp_boosterbox_cowgirl.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_boosterpack_rose"] = {
+		label = "Moon Packs Booster (Rose Foil)",
+		weight = 20,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "A sealed Moon Packs Series 1 booster in the Rose foil. Swipe the seal to rip.",
+		client = {
+			image = "mp_boosterpack_rose.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_boosterbox_rose"] = {
+		label = "Moon Packs Booster Box (Rose Foil)",
+		weight = 120,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "Contains 6 Moon Packs Series 1 boosters in the Rose foil.",
+		client = {
+			image = "mp_boosterbox_rose.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
 	["mp_binder"] = {
 		label = "Moon Packs Binder",
 		weight = 250,
 		stack = false,
 		close = true,
 		consume = 0,
-		description = "Series 1 binder. Stores one copy of each Moon Packs card.",
+		description = "Series 1 binder. Stores and stacks your Moon Packs cards.",
 		client = {
 			image = "mp_binder.png",
 		},
