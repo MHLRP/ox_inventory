@@ -29623,4 +29623,831 @@ return {
 			image = "mineraloil.png",
 		},
 	},
+
+	--- MOON PACKS SERIES 1
+
+	["mp_boosterpack"] = {
+		label = "Moon Packs Booster",
+		weight = 20,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "A sealed Moon Packs Series 1 booster. Swipe the seal to rip.",
+		client = {
+			image = "mp_boosterpack.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_boosterbox"] = {
+		label = "Moon Packs Booster Box",
+		weight = 120,
+		stack = true,
+		close = true,
+		consume = 0,
+		description = "Contains 6 Moon Packs Series 1 boosters.",
+		client = {
+			image = "mp_boosterbox.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_binder"] = {
+		label = "Moon Packs Binder",
+		weight = 250,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Series 1 binder. Stores one copy of each Moon Packs card.",
+		client = {
+			image = "mp_binder.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_toolbox"] = {
+		label = "Toolbox (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_toolbox.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_banana"] = {
+		label = "Banana (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_banana.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_ecola"] = {
+		label = "eCola (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_ecola.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_bandage"] = {
+		label = "Bandage (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_bandage.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_duffel_lime"] = {
+		label = "Lime Duffel (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_duffel_lime.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_duffel_pink"] = {
+		label = "Pink Duffel (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_duffel_pink.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_orange_tool"] = {
+		label = "Orange Tool (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_orange_tool.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_hot_dog"] = {
+		label = "Hot Dog (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_hot_dog.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_pistol"] = {
+		label = "Pistol (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_pistol.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_car_keys"] = {
+		label = "Car Keys (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_car_keys.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_cash"] = {
+		label = "Cash (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_cash.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_doctor"] = {
+		label = "Doctor (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_doctor.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_store_clerk"] = {
+		label = "Store Clerk (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_store_clerk.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_police_officer"] = {
+		label = "Police Officer (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_police_officer.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_chimpanzee"] = {
+		label = "Chimpanzee (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_chimpanzee.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_coyote"] = {
+		label = "Coyote (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_coyote.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_violet_boots"] = {
+		label = "Violet Boots (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_violet_boots.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_moto_jacket"] = {
+		label = "Moto Jacket (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_moto_jacket.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_tropical_print"] = {
+		label = "Tropical Print (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_tropical_print.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_masquerade"] = {
+		label = "Masquerade (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_masquerade.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_dollar_chain"] = {
+		label = "Dollar Chain (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_dollar_chain.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_overalls"] = {
+		label = "Overalls (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_overalls.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_great_white"] = {
+		label = "Great White (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_great_white.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_black_shirt"] = {
+		label = "Black Shirt (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_black_shirt.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_cyclist"] = {
+		label = "Cyclist (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_cyclist.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_uncommon_swimmer"] = {
+		label = "Swimmer (Uncommon)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Uncommon card.",
+		client = {
+			image = "mp_uncommon_swimmer.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_ajax"] = {
+		label = "Ajax (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_ajax.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_ash"] = {
+		label = "Ash (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_ash.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_daisy"] = {
+		label = "Daisy (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_daisy.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_dallas"] = {
+		label = "Dallas (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_dallas.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_kaylee"] = {
+		label = "Kaylee (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_kaylee.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_liz"] = {
+		label = "Liz (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_liz.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_marvin"] = {
+		label = "Marvin (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_marvin.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_minnie"] = {
+		label = "Minnie (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_minnie.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_noah"] = {
+		label = "Noah (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_noah.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_onion"] = {
+		label = "Onion (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_onion.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_shax"] = {
+		label = "Shax (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_shax.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_rare_syble"] = {
+		label = "Syble (Rare)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Rare card.",
+		client = {
+			image = "mp_rare_syble.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_ajax"] = {
+		label = "Ajax (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_ajax.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_ash"] = {
+		label = "Ash (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_ash.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_dallas"] = {
+		label = "Dallas (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_dallas.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_kati"] = {
+		label = "Kati (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_kati.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_kaylee"] = {
+		label = "Kaylee (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_kaylee.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_liz"] = {
+		label = "Liz (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_liz.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_marvin"] = {
+		label = "Marvin (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_marvin.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_minnie"] = {
+		label = "Minnie (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_minnie.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_noah"] = {
+		label = "Noah (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_noah.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_onion"] = {
+		label = "Onion (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_onion.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_rose"] = {
+		label = "Rose (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_rose.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_shax"] = {
+		label = "Shax (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_shax.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_legendary_syble"] = {
+		label = "Syble (Legendary)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Legendary card.",
+		client = {
+			image = "mp_legendary_syble.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_secret_duo"] = {
+		label = "Legendary Duo (Secret)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Secret card.",
+		client = {
+			image = "mp_secret_duo.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
 }
