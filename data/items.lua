@@ -29836,6 +29836,81 @@ return {
 		},
 	},
 
+	["mp_common_water_bottle"] = {
+		label = "Water Bottle (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_water_bottle.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_wallet"] = {
+		label = "Wallet (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_wallet.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_pre_roll"] = {
+		label = "Pre-Roll (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_pre_roll.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_radio"] = {
+		label = "Radio (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_radio.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
+	["mp_common_rolling_papers"] = {
+		label = "Rolling Papers (Common)",
+		weight = 5,
+		stack = false,
+		close = true,
+		consume = 0,
+		description = "Moon Packs Series 1 Common card.",
+		client = {
+			image = "mp_common_rolling_papers.png",
+		},
+		server = {
+			export = "moonlit-tradingcards.useItem",
+		},
+	},
+
 	["mp_uncommon_doctor"] = {
 		label = "Doctor (Uncommon)",
 		weight = 5,
